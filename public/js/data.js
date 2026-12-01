@@ -233,6 +233,70 @@ window.SITE = {
         ]
       },
       {
+        "title": "SIAP Kelurahan",
+        "sub": "Antrean & panduan layanan warga",
+        "cats": [
+          "web"
+        ],
+        "thumb": "layanan",
+        "image": "",
+        "deco": "tape",
+        "statusType": "concept",
+        "status": "",
+        "platform": "Web",
+        "problem": "Warga perlu tahu syarat layanan dan kepastian antrean sebelum datang ke kantor kelurahan.",
+        "solution": "Meja depan digital: pilih jenis layanan → ambil nomor antrean → dipanggil petugas → laporan untuk lurah.",
+        "users": "Warga, petugas, lurah",
+        "stack": "Rencana: HTML/CSS/JS · Cloudflare Pages · Supabase",
+        "ai": "",
+        "note": "Masih berupa project brief dan rancangan rinci, belum menjadi layanan resmi.",
+        "link": "",
+        "images": [
+          {
+            "src": "assets/projects/13-siap-kelurahan-beranda-mobile.jpeg",
+            "alt": "SIAP Kelurahan — Beranda pelayanan terbaru dari pengguna."
+          },
+          {
+            "src": "assets/projects/13-siap-kelurahan-login-mobile.jpeg",
+            "alt": "SIAP Kelurahan — Tampilan login terbaru dari pengguna."
+          },
+          {
+            "src": "assets/projects/13-siap-kelurahan-logo.png",
+            "alt": "SIAP Kelurahan — Logo dari sumber proyek."
+          }
+        ]
+      },
+      {
+        "title": "Q-Sat Edu",
+        "sub": "Kantor virtual 3D dengan 10 agen AI",
+        "cats": [
+          "ai"
+        ],
+        "thumb": "qsat",
+        "image": "",
+        "deco": "tape",
+        "statusType": "proto",
+        "status": "",
+        "platform": "Web 3D lokal + backend Windows",
+        "problem": "Mengelola banyak proyek sendirian butuh “tim” yang bisa diajak berbagi tugas.",
+        "solution": "Ruang kerja 3D tempat 10 agen AI virtual membantu koordinasi, rapat, dan pemantauan proyek, tersambung ke bot Telegram.",
+        "users": "Pengelola proyek",
+        "stack": "Three.js · backend lokal · Telegram Bot API · Cloudflare Workers",
+        "ai": "Router AI (Gemini, Groq, NVIDIA) + model Qwen lokal, diintegrasikan bertahap",
+        "note": "Ini agen virtual, bukan pegawai manusia. Tidak semua jalur AI aktif bersamaan.",
+        "link": "",
+        "images": [
+          {
+            "src": "assets/projects/09-qsat-kantor-3d.png",
+            "alt": "Q-Sat Edu — Screenshot kantor 3D versi tersimpan."
+          },
+          {
+            "src": "assets/projects/09-qsat-logo.png",
+            "alt": "Q-Sat Edu — Logo dari sumber proyek."
+          }
+        ]
+      },
+      {
         "title": "Kelasku",
         "sub": "Administrasi kelas digital",
         "cats": [
@@ -258,6 +322,85 @@ window.SITE = {
             "alt": "Kelasku — Dashboard terbaru dari pengguna; menggantikan pratinjau Kelasku lama."
           }
         ]
+      },
+      {
+        "title": "LEWU CBT",
+        "sub": "Ujian digital tanpa internet",
+        "cats": [
+          "sekolah",
+          "belajar"
+        ],
+        "thumb": "lewu",
+        "image": "",
+        "deco": "tape",
+        "statusType": "proto",
+        "status": "",
+        "platform": "Web lokal (LAN) + laptop Windows",
+        "problem": "Ujian online gagal begitu sinyal putus.",
+        "solution": "Laptop guru jadi server, siswa ujian lewat browser di Wi-Fi lokal. Login pakai QR Kelasku, soal PG/isian/esai, monitoring, ekspor, dan backup.",
+        "users": "Guru/pengawas, siswa SMP",
+        "stack": "Node.js · Express · SQLite · router Wi-Fi",
+        "ai": "",
+        "note": "Login QR sudah berhasil. Uji serentak satu kelas penuh belum tuntas.",
+        "link": "",
+        "images": [
+          {
+            "src": "assets/projects/04-lewu-ruang-siswa.png",
+            "alt": "LEWU CBT — Screenshot halaman siswa utuh."
+          },
+          {
+            "src": "assets/projects/04-lewu-maskot.png",
+            "alt": "LEWU CBT — Maskot dari dokumentasi proyek."
+          }
+        ]
+      },
+      {
+        "image": "",
+        "link": "",
+        "ai": "Model AI lokal di laptop, tanpa internet",
+        "title": "ThinkLab",
+        "sub": "AI pembelajaran offline di jaringan lokal",
+        "cats": [
+          "ai",
+          "belajar"
+        ],
+        "thumb": "thinklab",
+        "deco": "pin",
+        "statusType": "live",
+        "status": "",
+        "platform": "Server laptop Windows + browser HP (LAN)",
+        "problem": "Siswa di pedalaman juga berhak belajar dengan AI, walau sekolah tanpa internet.",
+        "solution": "Tutor AI yang berjalan di laptop sekolah dan diakses siswa lewat Wi-Fi lokal. Ada avatar 3D, mode ringan untuk HP, login kartu QR, dan dashboard guru.",
+        "users": "Siswa, guru, admin sekolah",
+        "stack": "Installer Windows · jaringan Wi-Fi lokal · web 3D client-side",
+        "note": "Dimulai dari PRD, kini versi 0.4 sudah berjalan. Berikutnya: versi untuk sekolah yang belum punya kartu QR.",
+        "images": [
+          {
+            "src": "assets/projects/03-thinklab-ikon.png",
+            "alt": "ThinkLab — Ikon dari build aplikasi. Resolusi asli 192 piksel; jangan diperbesar untuk hero."
+          }
+        ]
+      },
+      {
+        "title": "SMP Negeri 5 Sanaman Mantikei",
+        "sub": "Website profil sekolah",
+        "cats": [
+          "sekolah",
+          "web"
+        ],
+        "thumb": "ide",
+        "image": "assets/projects/smpn5.png",
+        "deco": "pin",
+        "statusType": "proto",
+        "status": "",
+        "platform": "Website",
+        "problem": "Informasi dan dokumentasi sekolah perlu disajikan dalam satu website.",
+        "solution": "Website profil sekolah dengan halaman profil, akademik, galeri, berita, dan kontak.",
+        "users": "Warga sekolah dan masyarakat",
+        "stack": "HTML / CSS / JavaScript",
+        "ai": "",
+        "note": "Tampilan diambil dari sumber proyek lokal. Status publikasi belum diverifikasi.",
+        "link": ""
       },
       {
         "title": "Lab Maya Air dan Api",
@@ -291,64 +434,6 @@ window.SITE = {
           {
             "src": "assets/projects/02-lab-maya-pilihan-aktivitas.jpeg",
             "alt": "Lab Maya Air dan Api — Menu Bilangan, Aljabar, serta Persamaan dan Pertidaksamaan dari pengguna."
-          }
-        ]
-      },
-      {
-        "image": "",
-        "link": "",
-        "ai": "Model AI lokal di laptop, tanpa internet",
-        "title": "ThinkLab",
-        "sub": "AI pembelajaran offline di jaringan lokal",
-        "cats": [
-          "ai",
-          "belajar"
-        ],
-        "thumb": "thinklab",
-        "deco": "pin",
-        "statusType": "live",
-        "status": "",
-        "platform": "Server laptop Windows + browser HP (LAN)",
-        "problem": "Siswa di pedalaman juga berhak belajar dengan AI, walau sekolah tanpa internet.",
-        "solution": "Tutor AI yang berjalan di laptop sekolah dan diakses siswa lewat Wi-Fi lokal. Ada avatar 3D, mode ringan untuk HP, login kartu QR, dan dashboard guru.",
-        "users": "Siswa, guru, admin sekolah",
-        "stack": "Installer Windows · jaringan Wi-Fi lokal · web 3D client-side",
-        "note": "Dimulai dari PRD, kini versi 0.4 sudah berjalan. Berikutnya: versi untuk sekolah yang belum punya kartu QR.",
-        "images": [
-          {
-            "src": "assets/projects/03-thinklab-ikon.png",
-            "alt": "ThinkLab — Ikon dari build aplikasi. Resolusi asli 192 piksel; jangan diperbesar untuk hero."
-          }
-        ]
-      },
-      {
-        "title": "LEWU CBT",
-        "sub": "Ujian digital tanpa internet",
-        "cats": [
-          "sekolah",
-          "belajar"
-        ],
-        "thumb": "lewu",
-        "image": "",
-        "deco": "tape",
-        "statusType": "proto",
-        "status": "",
-        "platform": "Web lokal (LAN) + laptop Windows",
-        "problem": "Ujian online gagal begitu sinyal putus.",
-        "solution": "Laptop guru jadi server, siswa ujian lewat browser di Wi-Fi lokal. Login pakai QR Kelasku, soal PG/isian/esai, monitoring, ekspor, dan backup.",
-        "users": "Guru/pengawas, siswa SMP",
-        "stack": "Node.js · Express · SQLite · router Wi-Fi",
-        "ai": "",
-        "note": "Login QR sudah berhasil. Uji serentak satu kelas penuh belum tuntas.",
-        "link": "",
-        "images": [
-          {
-            "src": "assets/projects/04-lewu-ruang-siswa.png",
-            "alt": "LEWU CBT — Screenshot halaman siswa utuh."
-          },
-          {
-            "src": "assets/projects/04-lewu-maskot.png",
-            "alt": "LEWU CBT — Maskot dari dokumentasi proyek."
           }
         ]
       },
@@ -435,36 +520,6 @@ window.SITE = {
         "link": ""
       },
       {
-        "title": "Q-Sat Edu",
-        "sub": "Kantor virtual 3D dengan 10 agen AI",
-        "cats": [
-          "ai"
-        ],
-        "thumb": "qsat",
-        "image": "",
-        "deco": "tape",
-        "statusType": "proto",
-        "status": "",
-        "platform": "Web 3D lokal + backend Windows",
-        "problem": "Mengelola banyak proyek sendirian butuh “tim” yang bisa diajak berbagi tugas.",
-        "solution": "Ruang kerja 3D tempat 10 agen AI virtual membantu koordinasi, rapat, dan pemantauan proyek, tersambung ke bot Telegram.",
-        "users": "Pengelola proyek",
-        "stack": "Three.js · backend lokal · Telegram Bot API · Cloudflare Workers",
-        "ai": "Router AI (Gemini, Groq, NVIDIA) + model Qwen lokal, diintegrasikan bertahap",
-        "note": "Ini agen virtual, bukan pegawai manusia. Tidak semua jalur AI aktif bersamaan.",
-        "link": "",
-        "images": [
-          {
-            "src": "assets/projects/09-qsat-kantor-3d.png",
-            "alt": "Q-Sat Edu — Screenshot kantor 3D versi tersimpan."
-          },
-          {
-            "src": "assets/projects/09-qsat-logo.png",
-            "alt": "Q-Sat Edu — Logo dari sumber proyek."
-          }
-        ]
-      },
-      {
         "title": "PIJAR",
         "sub": "Debugging Matematis — metode 5 langkah",
         "cats": [
@@ -491,40 +546,6 @@ window.SITE = {
           {
             "src": "assets/projects/10-pijar-lima-tahap-mobile.png",
             "alt": "PIJAR — Screenshot penerapan lima tahap PIJAR."
-          }
-        ]
-      },
-      {
-        "title": "SIAP Kelurahan",
-        "sub": "Antrean & panduan layanan warga",
-        "cats": [
-          "web"
-        ],
-        "thumb": "layanan",
-        "image": "",
-        "deco": "tape",
-        "statusType": "concept",
-        "status": "",
-        "platform": "Web",
-        "problem": "Warga perlu tahu syarat layanan dan kepastian antrean sebelum datang ke kantor kelurahan.",
-        "solution": "Meja depan digital: pilih jenis layanan → ambil nomor antrean → dipanggil petugas → laporan untuk lurah.",
-        "users": "Warga, petugas, lurah",
-        "stack": "Rencana: HTML/CSS/JS · Cloudflare Pages · Supabase",
-        "ai": "",
-        "note": "Masih berupa project brief dan rancangan rinci, belum menjadi layanan resmi.",
-        "link": "",
-        "images": [
-          {
-            "src": "assets/projects/13-siap-kelurahan-beranda-mobile.jpeg",
-            "alt": "SIAP Kelurahan — Beranda pelayanan terbaru dari pengguna."
-          },
-          {
-            "src": "assets/projects/13-siap-kelurahan-login-mobile.jpeg",
-            "alt": "SIAP Kelurahan — Tampilan login terbaru dari pengguna."
-          },
-          {
-            "src": "assets/projects/13-siap-kelurahan-logo.png",
-            "alt": "SIAP Kelurahan — Logo dari sumber proyek."
           }
         ]
       },
@@ -565,27 +586,6 @@ window.SITE = {
         "problem": "Latihan operasi hitung membutuhkan variasi aktivitas.",
         "solution": "Permainan matematika bertema robot dengan misi penjumlahan.",
         "users": "Siswa dan guru matematika",
-        "stack": "HTML / CSS / JavaScript",
-        "ai": "",
-        "note": "Tampilan diambil dari sumber proyek lokal. Status publikasi belum diverifikasi.",
-        "link": ""
-      },
-      {
-        "title": "SMP Negeri 5 Sanaman Mantikei",
-        "sub": "Website profil sekolah",
-        "cats": [
-          "sekolah",
-          "web"
-        ],
-        "thumb": "ide",
-        "image": "assets/projects/smpn5.png",
-        "deco": "pin",
-        "statusType": "proto",
-        "status": "",
-        "platform": "Website",
-        "problem": "Informasi dan dokumentasi sekolah perlu disajikan dalam satu website.",
-        "solution": "Website profil sekolah dengan halaman profil, akademik, galeri, berita, dan kontak.",
-        "users": "Warga sekolah dan masyarakat",
         "stack": "HTML / CSS / JavaScript",
         "ai": "",
         "note": "Tampilan diambil dari sumber proyek lokal. Status publikasi belum diverifikasi.",
