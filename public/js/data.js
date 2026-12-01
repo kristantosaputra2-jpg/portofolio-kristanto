@@ -83,7 +83,9 @@ window.SITE = {
       "Media STEM",
       "Offline-first",
       "AI Pendidikan",
-      "Android"
+      "Android",
+      "Layanan Publik",
+      "Kesehatan Digital"
     ],
     "tools": [],
     "stats": [

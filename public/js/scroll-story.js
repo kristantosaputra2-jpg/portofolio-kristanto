@@ -34,7 +34,7 @@ window.SCROLL_STORY = [
     title: 'Bukan cuma untuk *sekolah*.',
     items: [
       { k: 'Website bisnis & wisata', v: 'Step by Steph Tour, dwibahasa' },
-      { k: 'Layanan publik',          v: 'SIAP Kelurahan, antrean warga' },
+      { k: 'Layanan publik',          v: 'SIAP Kelurahan untuk antrean warga; Rumah Sehat Care untuk pencatatan layanan kesehatan dan persediaan obat' },
       { k: 'Agen AI & otomasi',       v: 'Q-Sat Edu, PenaPintar AI' },
       { k: 'Aplikasi Android',        v: 'MyStep, Lab Maya' },
       { k: 'Sistem sekolah',          v: 'Kelasku, SIMFONI, LEWU CBT' },
