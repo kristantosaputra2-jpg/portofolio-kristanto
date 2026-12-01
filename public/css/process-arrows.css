@@ -1,0 +1,19 @@
+/* =====================================================================
+   PANAH PENSIL — bagian "Cara kerja"
+   Garis ada di belakang teks (z-index 0) supaya tulisan tetap terbaca.
+   ===================================================================== */
+.pa-svg{position:absolute;left:0;top:0;z-index:0;overflow:visible;pointer-events:none}
+.pa-line,.pa-head{fill:none;stroke:var(--red);stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1 1;stroke-dashoffset:1}
+.pa-line{stroke-width:2.4;opacity:.88}
+.pa-ghost{stroke-width:1.1;opacity:.4}
+.pa-head{stroke-width:2.6}
+/* kedipan kecil saat panah sampai di angka berikutnya */
+.pa-seg .pa-head{transition:stroke-width .25s}
+.pa-seg.pa-done .pa-head{stroke-width:2.9}
+
+/* Laptop (berjajar 1 baris): benang merah dipindah ke bawah angka,
+   panah melompat di atas angka. */
+@media (min-width:1101px){
+  .steps svg.wave{top:66px;height:14px}
+  .steps .step h3{margin-top:30px}
+}
