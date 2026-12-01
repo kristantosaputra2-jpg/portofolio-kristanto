@@ -168,6 +168,71 @@ window.SITE = {
         ]
       },
       {
+        "title": "Web SMPN 7 Katingan Hilir",
+        "sub": "Website profil sekolah",
+        "cats": [
+          "web",
+          "sekolah"
+        ],
+        "thumb": "sekolah",
+        "image": "",
+        "deco": "pin",
+        "statusType": "dev",
+        "status": "",
+        "platform": "Website",
+        "problem": "Sekolah butuh wajah resmi di internet untuk profil, berita, galeri, dan pengumuman.",
+        "solution": "Website profil sekolah yang ringan dan mudah diperbarui.",
+        "users": "Masyarakat, siswa, orang tua, sekolah",
+        "stack": "HTML/CSS/JS · rencana domain .sch.id",
+        "ai": "",
+        "note": "Masih dikembangkan; belum tayang resmi.",
+        "link": "",
+        "images": [
+          {
+            "src": "assets/projects/12-smpn7-program.png",
+            "alt": "Program SMP Negeri 7 Katingan Hilir"
+          },
+          {
+            "src": "assets/projects/12-smpn7-hero.png",
+            "alt": "Beranda SMP Negeri 7 Katingan Hilir"
+          }
+        ]
+      },
+      {
+        "title": "Rumah Sehat Care",
+        "sub": "Pencatatan layanan kesehatan dan persediaan",
+        "cats": [
+          "web"
+        ],
+        "thumb": "klinik",
+        "deco": "pin",
+        "statusType": "proto",
+        "status": "Pratinjau dengan data contoh",
+        "platform": "Aplikasi web",
+        "problem": "Petugas membutuhkan pencatatan layanan pasien, posyandu, ibu hamil, serta persediaan obat dan alat dalam satu tempat.",
+        "solution": "Dashboard layanan, pencatatan pasien, grafik pertumbuhan anak, pemantauan persediaan, dan laporan dalam satu antarmuka.",
+        "users": "Petugas Rumah Sehat",
+        "stack": "",
+        "ai": "",
+        "note": "Tangkapan layar menggunakan mode data contoh. Penggunaan operasional belum dikonfirmasi.",
+        "link": "",
+        "image": "assets/projects/rumah-sehat-care/view-1.png",
+        "images": [
+          {
+            "src": "assets/projects/rumah-sehat-care/view-2.png",
+            "alt": "Rumah Sehat Care — statistik layanan"
+          },
+          {
+            "src": "assets/projects/rumah-sehat-care/view-3.png",
+            "alt": "Rumah Sehat Care — posyandu anak"
+          },
+          {
+            "src": "assets/projects/rumah-sehat-care/view-4.png",
+            "alt": "Rumah Sehat Care — obat dan alat medis"
+          }
+        ]
+      },
+      {
         "title": "Kelasku",
         "sub": "Administrasi kelas digital",
         "cats": [
@@ -426,37 +491,6 @@ window.SITE = {
           {
             "src": "assets/projects/10-pijar-lima-tahap-mobile.png",
             "alt": "PIJAR — Screenshot penerapan lima tahap PIJAR."
-          }
-        ]
-      },
-      {
-        "title": "Web SMPN 7 Katingan Hilir",
-        "sub": "Website profil sekolah",
-        "cats": [
-          "web",
-          "sekolah"
-        ],
-        "thumb": "sekolah",
-        "image": "",
-        "deco": "pin",
-        "statusType": "dev",
-        "status": "",
-        "platform": "Website",
-        "problem": "Sekolah butuh wajah resmi di internet untuk profil, berita, galeri, dan pengumuman.",
-        "solution": "Website profil sekolah yang ringan dan mudah diperbarui.",
-        "users": "Masyarakat, siswa, orang tua, sekolah",
-        "stack": "HTML/CSS/JS · rencana domain .sch.id",
-        "ai": "",
-        "note": "Masih dikembangkan; belum tayang resmi.",
-        "link": "",
-        "images": [
-          {
-            "src": "assets/projects/12-smpn7-program.png",
-            "alt": "Program SMP Negeri 7 Katingan Hilir"
-          },
-          {
-            "src": "assets/projects/12-smpn7-hero.png",
-            "alt": "Beranda SMP Negeri 7 Katingan Hilir"
           }
         ]
       },
