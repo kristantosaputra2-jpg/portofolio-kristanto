@@ -1,0 +1,58 @@
+/* =====================================================================
+   DOODLES — gaya untuk js/doodles.js (8 sentuhan "buku catatan hidup")
+   ===================================================================== */
+
+/* ---------- 1. Lingkaran & garis bawah pensil di nama klien ---------- */
+.wl span.dd-has{position:relative}
+.dd-mark{position:absolute;left:-8px;top:-6px;width:calc(100% - 20px);height:calc(100% + 12px);overflow:visible;pointer-events:none;z-index:-1}
+.dd-mark.dd-m1,.dd-mark.dd-m2{left:-2px;top:auto;bottom:-7px;width:calc(100% - 26px);height:9px}
+.wl span.dd-has:last-child .dd-mark{width:calc(100% + 16px)}
+.wl span.dd-has:last-child .dd-mark.dd-m1,.wl span.dd-has:last-child .dd-mark.dd-m2{width:calc(100% + 4px)}
+.dd-mark path{fill:none;stroke:var(--red);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;opacity:.85;
+  stroke-dasharray:1 1;stroke-dashoffset:1;transition:stroke-dashoffset .8s cubic-bezier(.6,0,.3,1) var(--dd-d,0s)}
+.dd-mark.dd-m1 path,.dd-mark.dd-m2 path{stroke-width:1.6;opacity:.7}
+.worked.dd-on .dd-mark path{stroke-dashoffset:0}
+
+/* ---------- 2. Stabilo menyapu (bentuk spidol, pinggir tidak rata) ---------- */
+.hl:not(.sa .hl){
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 20' preserveAspectRatio='none'%3E%3Cpath d='M3 7 C 40 2, 110 5, 197 2 L 195 9 L 199 16 C 130 19, 70 15, 5 18 L 1 12 Z' fill='%23f1e06e'/%3E%3Cpath d='M10 15 C 70 13, 140 16, 190 13' stroke='%23e6d24f' stroke-width='1.2' fill='none' opacity='.6'/%3E%3C/svg%3E");
+  transition:background-size 1.15s cubic-bezier(.65,0,.35,1) .2s}
+
+/* ---------- 3. Sobekan kertas + selotip di antara bagian ---------- */
+.dd-tear{position:relative;height:40px;margin:-8px 0;z-index:3;pointer-events:none;filter:drop-shadow(0 3px 3px rgba(0,0,0,.12))}
+.dd-strip{position:absolute;left:-3%;right:-3%;top:12px;height:16px;background:#fbfaf7;
+  -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 16' preserveAspectRatio='none'%3E%3Cpath d='M0 3 L7 1 L13 4 L21 0 L28 3 L36 1 L44 4 L51 1 L60 3 L67 0 L75 4 L83 1 L90 3 L98 0 L106 4 L113 1 L120 3 L120 13 L112 16 L105 12 L97 15 L89 12 L81 16 L74 13 L66 15 L58 12 L50 16 L43 13 L35 15 L27 12 L19 16 L12 13 L5 15 L0 12 Z'/%3E%3C/svg%3E") 0 0/120px 100% repeat-x;
+          mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 16' preserveAspectRatio='none'%3E%3Cpath d='M0 3 L7 1 L13 4 L21 0 L28 3 L36 1 L44 4 L51 1 L60 3 L67 0 L75 4 L83 1 L90 3 L98 0 L106 4 L113 1 L120 3 L120 13 L112 16 L105 12 L97 15 L89 12 L81 16 L74 13 L66 15 L58 12 L50 16 L43 13 L35 15 L27 12 L19 16 L12 13 L5 15 L0 12 Z'/%3E%3C/svg%3E") 0 0/120px 100% repeat-x}
+/* garis lubang sobekan */
+.dd-strip::after{content:"";position:absolute;left:0;right:0;top:7px;border-top:1.5px dashed rgba(0,0,0,.14)}
+.dd-tape{position:absolute;top:4px;width:96px;height:30px;background:rgba(244,229,138,.78);box-shadow:0 1px 2px rgba(0,0,0,.08);
+  -webkit-mask:linear-gradient(90deg,transparent 0 2px,#000 2px calc(100% - 2px),transparent 0);mask:linear-gradient(90deg,transparent 0 2px,#000 2px calc(100% - 2px),transparent 0)}
+.dd-t0{rotate:-.6deg}.dd-t0 .dd-tape{left:16%;rotate:-5deg}
+.dd-t1{rotate:.5deg}.dd-t1 .dd-tape{left:68%;rotate:4deg;background:rgba(201,218,240,.8)}
+.dd-t2{rotate:-.3deg}.dd-t2 .dd-tape{left:42%;rotate:-2deg;background:rgba(244,207,217,.8)}
+@media (max-width:580px){.dd-tear{height:32px}.dd-tape{width:70px;height:24px}}
+
+/* ---------- 4. Sticky note bergoyang (digantung dari pin/selotip) ---------- */
+.dd-sway{transform:rotate(calc(var(--dd-sw,0deg) * var(--dd-k,1)));transform-origin:50% 0}
+
+/* ---------- 5. Kartu karya bertumpuk seperti polaroid (HP) ---------- */
+@media (max-width:580px){
+  #cards.cards{align-items:start;gap:34px}
+  #cards .card{position:sticky;top:calc(80px + var(--dd-i,0) * 9px);
+    transition:rotate .4s var(--spring),translate .4s var(--spring),box-shadow .3s,scale .45s var(--ease),filter .45s}
+  #cards .card.dd-under{scale:.93;filter:brightness(.93)}
+}
+
+/* ---------- 7. Jejak pensil kursor (laptop) ---------- */
+#dd-trail{position:fixed;inset:0;width:100vw;height:100vh;z-index:140;pointer-events:none}
+
+/* ---------- 8. Pesawat kertas ---------- */
+.dd-plane{position:fixed;width:48px;height:48px;z-index:160;pointer-events:none;filter:drop-shadow(2px 4px 3px rgba(0,0,0,.25))}
+.dd-plane svg{width:100%;height:100%}
+
+/* ---------- Pengunjung yang mematikan animasi ---------- */
+@media (prefers-reduced-motion:reduce){
+  .dd-mark path{stroke-dashoffset:0}
+  .dd-sway{transform:none}
+  #cards .card{position:relative}
+}

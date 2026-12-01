@@ -1,0 +1,85 @@
+/* =====================================================================
+   TOMBOL WHATSAPP MELAYANG + MODE MALAM (lihat js/wa-night.js)
+   ===================================================================== */
+
+/* ---------- 3. Tombol WhatsApp: sticky note kecil di pojok ---------- */
+#dd-wa{position:fixed;right:18px;bottom:20px;z-index:45;display:flex;align-items:center;gap:8px;
+  padding:10px 14px 10px 12px;background:var(--yellow-n);color:#161616;text-decoration:none;
+  font-family:var(--hand);font-size:16px;line-height:1.05;box-shadow:0 2px 2px rgba(0,0,0,.08),0 10px 18px -8px rgba(0,0,0,.4);
+  rotate:-4deg;translate:0 140%;opacity:0;pointer-events:none;
+  transition:translate .55s var(--spring),opacity .3s,rotate .3s var(--spring)}
+#dd-wa.show{translate:0 0;opacity:1;pointer-events:auto}
+#dd-wa:hover,#dd-wa:focus-visible{rotate:0deg;translate:0 -3px}
+#dd-wa svg{width:26px;height:26px;color:#1f8f4e;flex:none}
+#dd-wa .dd-wa-tape{position:absolute;top:-9px;left:50%;width:44px;height:16px;margin-left:-22px;background:rgba(201,218,240,.85);rotate:3deg}
+/* lambaian kecil sesekali supaya terlihat */
+@media (prefers-reduced-motion:no-preference){
+  #dd-wa.show svg{animation:ddWave 6s ease-in-out 1.2s infinite;transform-origin:50% 60%}
+  @keyframes ddWave{0%,86%,100%{transform:rotate(0)}89%{transform:rotate(-14deg)}92%{transform:rotate(12deg)}95%{transform:rotate(-8deg)}}
+}
+@media (max-width:580px){
+  #dd-wa{right:12px;bottom:14px;padding:8px 11px 8px 9px;font-size:14px}
+  #dd-wa svg{width:22px;height:22px}
+}
+.modal.open~#dd-wa,body:has(.modal.open) #dd-wa{opacity:0;pointer-events:none}
+
+/* ---------- 4. Tombol tema: ☀ Terang | ☾ Gelap ---------- */
+#dd-lamp{position:relative;display:inline-grid;grid-template-columns:1fr 1fr;align-items:center;height:36px;margin-left:12px;padding:3px;
+  border:1.6px solid var(--ink);border-radius:999px;background:var(--paper);color:var(--ink);box-shadow:2px 2px 0 var(--ink);cursor:pointer;
+  font-family:var(--hand);font-size:15px;transition:background .3s,box-shadow .15s,translate .15s}
+#dd-lamp:hover{translate:-1px -1px;box-shadow:3px 3px 0 var(--ink)}
+#dd-lamp:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+.dd-opt{position:relative;z-index:1;display:flex;align-items:center;gap:5px;padding:0 10px;height:100%;transition:color .3s}
+.dd-opt svg{width:16px;height:16px}
+.dd-opt em{font-style:normal;line-height:1}
+.dd-knob{position:absolute;top:3px;bottom:3px;left:3px;width:calc(50% - 3px);border-radius:999px;background:var(--yellow-n);
+  border:1.4px solid var(--ink);transition:translate .35s var(--spring),background .3s}
+.dd-sun{color:#161616}
+html.dd-night #dd-lamp{box-shadow:2px 2px 0 #000}
+html.dd-night .dd-knob{translate:100% 0;background:#f4d58a}
+html.dd-night .dd-sun{color:var(--ink)}
+html.dd-night .dd-moon{color:#161616}
+@media (max-width:860px){
+  #dd-lamp{margin-left:auto;margin-right:8px;height:34px}
+  .dd-opt{padding:0 8px}
+  .dd-opt em{display:none}
+}
+
+/* ---------- 4. Tema gelap: meja gelap, kertas tetap terang ---------- */
+html.dd-night{
+  --bg:#2c2721; --paper:#3a332b; --red:#f0444c; --ink:#efe8db; --ink-2:#c9c0b2; --muted:#9a9084;
+  --shadow:0 1px 1px rgba(0,0,0,.3),0 10px 22px -8px rgba(0,0,0,.7);
+  color-scheme:dark}
+html.dd-night body{background-color:var(--bg);
+  background-image:linear-gradient(rgba(255,240,210,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,240,210,.05) 1px,transparent 1px)}
+html.dd-night header.nav{background:rgba(44,39,33,.88);border-bottom-color:rgba(255,255,255,.08)}
+
+/* benda-benda kertas: tinta kembali gelap, kertas sedikit kekuningan kena lampu */
+html.dd-night :is(.card,.sheet,.torn,.stack-card,.note,.ld-note,.modal .box,.dd-tear,.tag,#dd-wa,.step .circ,.band.yellow,.share-note){
+  --ink:#161616; --ink-2:#4b4b4b; --muted:#6f6a62; --paper:#f3efe5; color:#161616}
+html.dd-night :is(.card,.sheet,.stack-card,.note,.modal .box){filter:brightness(.97) sepia(.05)}
+html.dd-night .dd-strip{background:#efe9dc}
+
+/* stabilo di malam hari: kuning keemasan lebih redup supaya tulisan terang tetap terbaca */
+html.dd-night .hl:not(.sa .hl){
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 20' preserveAspectRatio='none'%3E%3Cpath d='M3 7 C 40 2, 110 5, 197 2 L 195 9 L 199 16 C 130 19, 70 15, 5 18 L 1 12 Z' fill='%23c9a227' fill-opacity='.55'/%3E%3C/svg%3E")}
+
+/* tombol "Gulir untuk jelajah": latarnya kertas transparan → tulisan gelap */
+html.dd-night .scroll-pill{background:rgba(246,245,241,.88);color:#161616;--ink-2:#4b4b4b}
+
+/* daftar klien: abu-abu bawaan terlalu redup di meja gelap */
+html.dd-night .wl span{color:#d6cdbf}
+html.dd-night .wl span:hover{color:#fff}
+
+/* tombol & isian di luar kertas */
+html.dd-night .btn{box-shadow:3px 3px 0 #000}
+html.dd-night .btn:hover{background:#3a352e}
+html.dd-night :is(.card,.sheet) .btn:hover{background:#fff}
+html.dd-night .filters button[aria-pressed="true"]{background:var(--ink);color:#161616}
+html.dd-night :is(input,select,textarea){color:#161616}
+
+/* lingkaran cahaya lampu */
+#dd-glow{position:fixed;inset:0;z-index:44;pointer-events:none;opacity:0;transition:opacity .6s;
+  background:radial-gradient(circle at var(--lx,50%) var(--ly,32%),rgba(255,214,150,.16) 0,rgba(255,200,130,.06) 25%,rgba(0,0,0,0) 45%,rgba(0,0,0,.14) 85%)}
+html.dd-night #dd-glow{opacity:1}
+
