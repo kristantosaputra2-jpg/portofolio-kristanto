@@ -41,5 +41,16 @@
     "added": "2026-12-03",
     "title_en": "record-wall",
     "description_en": "A one-page template of an interactive living-room wall with a vinyl shelf. Slide through the album covers on the wall, or pull a record from the shelf: the sleeve rises and unfolds on the wall, the vinyl slides out, a tonearm appears, and play spins the record with music generated live in the browser. Built as a single HTML file with plain CSS and JavaScript and no libraries, responsive on phone and desktop, every album and line of copy editable in index.html, and ready for GitHub Pages."
+  },
+  {
+    "title": "maison-vell",
+    "thumbnail": "/assets/uploads/maison-vell-thumbnail.jpg",
+    "description": "Template lookbook runway mode: enam model berdiri berjajar menjauh ke kabut biru di kiri layar. Geser, scroll, atau tekan tombol panah untuk memajukan barisan: model terdepan keluar, yang lain maju, look baru muncul dari kejauhan, sementara kolom produk dan nomor look ikut bergulir tanpa henti. Dibuat dalam satu file HTML dengan CSS dan JavaScript biasa tanpa library, responsif di HP dan desktop, semua teks, gambar, dan produk bisa diganti di index.html, dan siap tayang di GitHub Pages.",
+    "video": "/assets/uploads/maison-vell-loop.mp4",
+    "preview": "https://kristantosaputra2-jpg.github.io/maison-vell/",
+    "repo": "https://github.com/kristantosaputra2-jpg/maison-vell",
+    "added": "2026-12-03",
+    "title_en": "maison-vell",
+    "description_en": "A fashion runway lookbook template: six models stand in a line that recedes into a soft blue haze on the left. Drag, scroll or press the arrow keys to walk the line forward: the front model slides out, the others step up, a new look arrives from the distance, and the product column and look number roll along in an endless loop. Built as a single HTML file with plain CSS and JavaScript and no libraries, responsive on phone and desktop, every line of copy, image and product editable in index.html, and ready for GitHub Pages."
   }
 ]
