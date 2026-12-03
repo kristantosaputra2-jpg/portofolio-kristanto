@@ -18,7 +18,7 @@ Cek di link pratinjau itu:
 - [ ] Halaman terbuka normal, di HP juga
 - [ ] Tombol **ID | EN** mengganti semua teks
 - [ ] Tombol **Terang | Gelap** berfungsi
-- [ ] `/admin` dan `/berbagi.html` diarahkan ke beranda
+- [ ] `/berbagi.html` diarahkan ke beranda, `/admin` membuka Pages CMS
 
 Kalau sudah oke, gabungkan ke web utama lewat website GitHub: buka repo → **Pull requests** → **New pull request** → *base:* `main`, *compare:* `v3-template-design` → **Create pull request** → **Merge pull request**.
 
@@ -30,7 +30,7 @@ Admin lama memakai database D1 bernama binding `MRK_DB`. Database itu sekarang t
 
 ## 4. Hubungkan Pages CMS (sekali saja)
 
-1. Buka **https://app.pagescms.org** → **Sign in with GitHub**.
+1. Buka **kristantosaputra.my.id/admin** (atau klik **Admin** di footer web) → otomatis diarahkan ke Pages CMS → **Sign in with GitHub**.
 2. Izinkan Pages CMS mengakses repo **portofolio-kristanto** (pilih *Only select repositories* → pilih repo itu).
 3. Pilih repo `portofolio-kristanto`, lalu cabang **main**.
 4. Di menu kiri akan muncul 3 formulir:

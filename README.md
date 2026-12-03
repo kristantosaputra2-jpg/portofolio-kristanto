@@ -9,12 +9,13 @@ Semua isi web tersimpan sebagai file JSON di repo, dan bisa diubah lewat formuli
 |---|---|---|
 | Admin | `/admin` + database Cloudflare D1 | **Pages CMS** saja (satu tempat) |
 | Isi portofolio | Database D1 / `js/data.js` | `public/content/portfolio.id.json` + `portfolio.en.json` |
-| Halaman Berbagi | Ada (isi masih dummy) | Dihapus. `/berbagi.html` dan `/admin` dialihkan ke beranda |
+| Halaman Berbagi | Ada (isi masih dummy) | Dihapus. `/berbagi.html` dialihkan ke beranda |
+| Masuk admin | `/admin` | Klik **Admin** di footer, atau buka `kristantosaputra.my.id/admin` → langsung ke Pages CMS |
 | Template Design | – | Bagian baru, data di `public/karya/template.json` |
 | Bahasa | Campur | Tombol **ID \| EN**, semua teks ikut berganti |
 | Tema gelap | Agak gelap | Meja lebih hangat, lampu lebih terang |
 
-Admin lama bisa dikembalikan kapan saja dari tag Git `backup-admin-lama` (lihat **PANDUAN-PAGES-CMS.md**, langkah 1).
+Admin lama bisa dikembalikan kapan saja dari cabang Git `backup-admin-lama` (lihat **PANDUAN-PAGES-CMS.md**, langkah 1).
 
 ## Isi folder penting
 

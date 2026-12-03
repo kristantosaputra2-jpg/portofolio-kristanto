@@ -249,7 +249,7 @@
       '<nav>' + NAV.slice(1).map(function(n){ return '<a href="#' + n[0] + '">' + n[1] + '</a>'; }).join('') + '</nav>' +
       '<button class="up magnetic" aria-label="Kembali ke atas"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button></div>' +
       '<div class="giant" id="giant" aria-hidden="true">' + esc((S.brand.first + ' ' + S.brand.last).toUpperCase()) + '</div>' +
-      '<p class="copy">© ' + new Date().getFullYear() + ' ' + esc(S.footer.copy) + '</p></div>' +
+      '<p class="copy">© ' + new Date().getFullYear() + ' ' + esc(S.footer.copy) + ' · <a href="/admin" class="admin-link" rel="nofollow">Admin</a></p></div>' +
       '<div class="base">' + esc(S.footer.base) + '</div></footer>' +
       '<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="m-title" data-lenis-prevent>' +
         '<div class="box"><span class="tape"></span><button class="x" aria-label="Tutup">×</button><div class="thumb" id="m-thumb"></div>' +

@@ -1,5 +1,6 @@
-/admin / 301
-/admin/* / 301
-/admin.html / 301
+# Admin = Pages CMS (login GitHub). Ketik kristantosaputra.my.id/admin
+/admin https://app.pagescms.org 302
+/admin/* https://app.pagescms.org 302
+/admin.html https://app.pagescms.org 302
 /berbagi / 301
 /berbagi.html / 301

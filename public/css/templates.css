@@ -82,3 +82,7 @@ html.tp-lock,html.tp-lock body{overflow:hidden}
   .tp-stage{padding:0}
   .tp-frame-wrap{border:0}
 }
+
+/* link Admin kecil di footer → Pages CMS */
+.admin-link{color:inherit;opacity:.55;text-decoration:underline;text-underline-offset:3px}
+.admin-link:hover,.admin-link:focus-visible{opacity:1}
