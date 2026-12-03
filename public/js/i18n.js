@@ -102,7 +102,7 @@
       if (m.type === 'attributes') pending.push(m.target);
       else m.addedNodes.forEach(function (n) { pending.push(n); });
     });
-    if (!q) { q = true; W.requestAnimationFrame(function () { q = false; var list = pending; pending = []; mo.disconnect(); list.forEach(translate); langButton(); observe(); }); }
+    if (!q) { q = true; (D.hidden ? setTimeout : W.requestAnimationFrame)(function () { q = false; var list = pending; pending = []; mo.disconnect(); list.forEach(translate); langButton(); observe(); }); }
   });
   function observe() { mo.observe(D.body, { childList: true, subtree: true, characterData: false, attributes: true, attributeFilter: ATTRS }); }
   var restored = false;

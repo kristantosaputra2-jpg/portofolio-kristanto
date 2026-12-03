@@ -226,7 +226,7 @@
   var mo = new MutationObserver(function () {
     setup();
     // tombol "Tampilkan semua" / filter mengubah kartu yang terlihat
-    if (!queued) { queued = true; W.requestAnimationFrame(function () { queued = false; stackCards(); }); }
+    if (!queued) { queued = true; (D.hidden ? setTimeout : W.requestAnimationFrame)(function () { queued = false; stackCards(); }); }
   });
   function start() { setup(); mo.observe(D.body, { childList: true, subtree: true }); }
   if (D.readyState === 'loading') D.addEventListener('DOMContentLoaded', start); else start();

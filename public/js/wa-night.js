@@ -108,7 +108,7 @@
   /* ---------- PEMASANGAN ---------- */
   var q = false;
   function setup() { lampButton(); lampGlow(); waButton(); }
-  var mo = new MutationObserver(function () { if (!q) { q = true; W.requestAnimationFrame(function () { q = false; setup(); }); } });
+  var mo = new MutationObserver(function () { if (!q) { q = true; (D.hidden ? setTimeout : W.requestAnimationFrame)(function () { q = false; setup(); }); } });
   function start() { setup(); mo.observe(D.body, { childList: true, subtree: true }); }
   if (D.readyState === 'loading') D.addEventListener('DOMContentLoaded', start); else start();
   W.addEventListener('scroll', waVisibility, { passive: true });

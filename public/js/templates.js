@@ -168,7 +168,7 @@
     });
   }
   var q = false;
-  var mo = new MutationObserver(function () { if (!q) { q = true; W.requestAnimationFrame(function () { q = false; bind(); }); } });
+  var mo = new MutationObserver(function () { if (!q) { q = true; (D.hidden ? setTimeout : W.requestAnimationFrame)(function () { q = false; bind(); }); } });
   function start() { bind(); mo.observe(D.body, { childList: true, subtree: true }); }
   if (D.readyState === 'loading') D.addEventListener('DOMContentLoaded', start); else start();
 })(window, document);
