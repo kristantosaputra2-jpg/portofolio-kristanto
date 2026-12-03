@@ -22,6 +22,10 @@ content:
         label: "Keterangan singkat"
         type: "text"
         required: true
+      - name: "video"
+        label: "Video loop (opsional, MP4) — diputar tanpa suara di kartu menggantikan thumbnail"
+        type: "file"
+        description: "Upload video pendek. Kalau lebih dari 10 detik atau lebih dari 5 MB, GitHub otomatis memotong & mengompresnya dalam ±2 menit. Thumbnail tetap wajib (dipakai sebagai gambar awal)."
       - name: "preview"
         label: "Link preview live (web yang sudah online, BUKAN link repo)"
         type: "string"

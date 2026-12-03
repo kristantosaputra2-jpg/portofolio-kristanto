@@ -7,6 +7,8 @@ import vm from 'node:vm';
 const code = await readFile('public/js/templates.js', 'utf8');
 const ctx = {window: {}, document: {readyState: 'complete', querySelectorAll: () => [], getElementById: () => null, body: {}}, MutationObserver: class { observe() {} }};
 ctx.window.requestAnimationFrame = f => f();
+ctx.window.matchMedia = () => ({matches: false});
+ctx.navigator = {};
 vm.createContext(ctx);
 vm.runInContext(code.replace('(window, document)', '(window, document)'), ctx);
 const T = ctx.window.FolioTemplates;
@@ -42,4 +44,18 @@ test('format harga', () => {
   assert.equal(T.formatPrice('49000', 'en'), 'Rp49,000');
   assert.equal(T.formatPrice('Gratis ongkir', 'id'), 'Gratis ongkir');
   assert.equal(T.formatPrice('', 'id'), '');
+});
+
+test('video loop: hanya file video lokal yang dipakai', () => {
+  ctx.window.FOLIO_LANG = 'id';
+  ctx.window.SITE = {templates: {}};
+  const base = {title: 'A', preview: 'https://a.example/', repo: 'https://github.com/a/b', thumbnail: '/assets/uploads/a.jpg'};
+  ctx.window.TEMPLATES = [{...base, video: '/assets/uploads/demo.mp4'}];
+  let html = ctx.window.tTemplates();
+  assert.match(html, /<video class="tp-vid"[^>]*data-src="\/assets\/uploads\/demo\.mp4"/);
+  assert.match(html, /poster="\/assets\/uploads\/a\.jpg"/);
+  ctx.window.TEMPLATES = [{...base, video: 'https://evil.example/x.mp4'}];
+  html = ctx.window.tTemplates();
+  assert.doesNotMatch(html, /<video/, 'video dari situs lain ditolak');
+  assert.match(html, /<img src="\/assets\/uploads\/a\.jpg"/);
 });

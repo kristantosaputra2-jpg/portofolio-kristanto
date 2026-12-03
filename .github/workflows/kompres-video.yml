@@ -1,0 +1,43 @@
+# Otomatis mengompres video template yang diupload lewat Pages CMS.
+# Jalan setiap ada file baru di public/assets/uploads pada cabang main.
+# Hasilnya (≤10 detik, tanpa suara, ≤5 MB) disimpan kembali ke repo,
+# lalu Cloudflare memperbarui web seperti biasa.
+name: Kompres video template
+
+on:
+  push:
+    branches: [main]
+    paths: ['public/assets/uploads/**']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: kompres-video
+  cancel-in-progress: false
+
+jobs:
+  kompres:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Pasang ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+
+      - name: Kompres video
+        run: bash scripts/compress-videos.sh
+
+      - name: Simpan hasil ke repo
+        run: |
+          git config user.name "kompres-video-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A public/assets/uploads public/karya/template.json
+          if git diff --cached --quiet; then
+            echo "Tidak ada perubahan."
+          else
+            git commit -m "Kompres video template otomatis"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi

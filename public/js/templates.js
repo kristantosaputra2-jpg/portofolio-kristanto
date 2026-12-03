@@ -5,12 +5,14 @@
    - Gratis  = ada link repo GitHub  → tombol "Download ZIP"
    - Premium = ada link Lynk.id      → badge mahkota, harga, tombol "Beli"
    - Label "Baru" otomatis selama 14 hari sejak tanggal ditambahkan
+   - Video loop (opsional): diputar tanpa suara di kartu, hanya saat terlihat
    Teks tombol & judul bagian diambil dari content/portfolio.<bahasa>.json → "templates".
    ===================================================================== */
 (function (W, D) {
   var NEW_DAYS = 14;
   var esc = function (v) { return String(v == null ? '' : v).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
   var https = function (u) { u = String(u || '').trim(); return /^https:\/\/[^\s"'<>]+$/i.test(u) ? u : ''; };
+  var vid = function (u) { u = String(u || '').trim(); return /^\/?assets\/[\w./-]+\.(mp4|webm|m4v)$/i.test(u) ? u.replace(/^(?!\/)/, '/') : ''; };
   var img = function (u) { u = String(u || '').trim(); return https(u) || (/^\/?assets\/[\w./-]+$/i.test(u) ? u.replace(/^(?!\/)/, '/') : ''); };
 
   /* ---------- logika (juga dipakai tes) ---------- */
@@ -72,7 +74,9 @@
       return '<article class="tp-card zoom" data-tier="' + k + '" data-i="' + i + '" style="--sd:' + ((i % 3) * 0.12) + 's">' +
         '<span class="tape"></span>' +
         '<button type="button" class="tp-thumb" data-preview="' + i + '" aria-label="' + esc(u.preview + ': ' + txt(t, 'title')) + '">' +
-          (th ? '<img src="' + esc(th) + '" alt="" loading="lazy" decoding="async">' : '<span class="tp-noimg">' + esc(txt(t, 'title')) + '</span>') +
+          (vid(t.video)
+            ? '<video class="tp-vid" muted loop playsinline preload="none" aria-hidden="true"' + (th ? ' poster="' + esc(th) + '"' : '') + ' data-src="' + esc(vid(t.video)) + '"></video>'
+            : th ? '<img src="' + esc(th) + '" alt="" loading="lazy" decoding="async">' : '<span class="tp-noimg">' + esc(txt(t, 'title')) + '</span>') +
           '<span class="tp-tags">' + badge + (isNew(t.added) ? '<span class="tp-badge tp-new">' + esc(u.isNew) + '</span>' : '') + '</span>' +
           '<span class="tp-peek">' + EYE + esc(u.preview) + '</span>' +
         '</button>' +
@@ -150,11 +154,31 @@
     current = null;
   }
 
+  /* ---------- video loop di kartu: diputar hanya saat terlihat ---------- */
+  var calm = W.matchMedia('(prefers-reduced-motion: reduce)').matches || !!(navigator.connection && navigator.connection.saveData);
+  var vio = ('IntersectionObserver' in W) ? new IntersectionObserver(function (es) {
+    es.forEach(function (e) {
+      var v = e.target;
+      if (e.isIntersecting) {
+        if (!v.src) v.src = v.dataset.src;          // file video baru diunduh saat kartu terlihat
+        var p = v.play(); if (p && p.catch) p.catch(function () {});
+      } else if (!v.paused) v.pause();
+    });
+  }, { threshold: 0.25 }) : null;
+  function bindVideos(sec) {
+    sec.querySelectorAll('video.tp-vid').forEach(function (v) {
+      if (v.dataset.tpv) return; v.dataset.tpv = '1';
+      if (calm || !vio) return;                    // hemat data / tanpa animasi → cukup gambar thumbnail
+      vio.observe(v);
+    });
+  }
+
   /* ---------- interaksi kartu & filter ---------- */
   function bind() {
     var sec = D.getElementById('templates');
     // menu "Template" disembunyikan kalau belum ada template
     D.querySelectorAll('a[href="#templates"]').forEach(function (a) { a.hidden = !sec; });
+    if (sec) bindVideos(sec);
     if (!sec || sec.dataset.tpBound) return;
     sec.dataset.tpBound = '1';
     sec.addEventListener('click', function (e) {
