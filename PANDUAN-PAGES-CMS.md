@@ -4,31 +4,13 @@ Ikuti urutannya. Langkah 1–3 cukup dilakukan **sekali**.
 
 ---
 
-## 1. Simpan backup admin lama (sekali saja)
+## 1. Backup admin lama ✅ (sudah dikerjakan Joy)
 
-Sebelum menimpa isi repo, tandai versi lama supaya bisa dikembalikan kapan saja.
+Versi sebelum v3 disimpan di cabang **`backup-admin-lama`**. Untuk mengembalikan admin lama nanti, buka cabang itu di GitHub → **Code → Download ZIP**, atau gabungkan cabang itu ke `main`.
 
-**Lewat GitHub Desktop / terminal** di folder repo `portofolio-kristanto`:
+## 2. Cabang percobaan ✅ (sudah dikerjakan Joy)
 
-```bash
-git pull
-git tag backup-admin-lama
-git push origin backup-admin-lama
-```
-
-**Lewat website GitHub** (kalau tidak pakai terminal): buka repo → **Releases** → **Draft a new release** → di kotak *Choose a tag* ketik `backup-admin-lama` → **Create new tag** → **Publish release**.
-
-> Untuk mengembalikan admin lama nanti: unduh ZIP dari release/tag `backup-admin-lama`.
-
-## 2. Upload v3 ke cabang percobaan dulu (bukan langsung ke web utama)
-
-```bash
-git checkout -b v3-template-design
-# hapus semua isi lama KECUALI folder .git, lalu salin seluruh isi zip v3 ke folder repo
-git add -A
-git commit -m "v3: Template Design, Pages CMS, bahasa ID/EN, hapus admin lama"
-git push -u origin v3-template-design
-```
+Semua perubahan v3 ada di cabang **`v3-template-design`**. Web utama (`main`) belum berubah.
 
 Cloudflare Pages otomatis membuat **link pratinjau** untuk cabang ini, misalnya `v3-template-design.<nama-proyek>.pages.dev`. Linknya ada di dashboard Cloudflare → proyek → **Deployments**.
 
@@ -38,15 +20,7 @@ Cek di link pratinjau itu:
 - [ ] Tombol **Terang | Gelap** berfungsi
 - [ ] `/admin` dan `/berbagi.html` diarahkan ke beranda
 
-Kalau sudah oke, gabungkan ke web utama:
-
-```bash
-git checkout main
-git merge v3-template-design
-git push
-```
-
-(Atau lewat website GitHub: buat **Pull request** dari `v3-template-design` ke `main`, lalu **Merge**.)
+Kalau sudah oke, gabungkan ke web utama lewat website GitHub: buka repo → **Pull requests** → **New pull request** → *base:* `main`, *compare:* `v3-template-design` → **Create pull request** → **Merge pull request**.
 
 ## 3. Rapikan pengaturan Cloudflare (opsional)
 
