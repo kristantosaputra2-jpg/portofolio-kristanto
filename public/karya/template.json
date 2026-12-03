@@ -52,5 +52,17 @@
     "added": "2026-12-03",
     "title_en": "maison-vell",
     "description_en": "A fashion runway lookbook template: six models stand in a line that recedes into a soft blue haze on the left. Drag, scroll or press the arrow keys to walk the line forward: the front model slides out, the others step up, a new look arrives from the distance, and the product column and look number roll along in an endless loop. Built as a single HTML file with plain CSS and JavaScript and no libraries, responsive on phone and desktop, every line of copy, image and product editable in index.html, and ready for GitHub Pages."
+  },
+  {
+    "title": "haldoren",
+    "thumbnail": "/assets/uploads/haldoren-thumbnail.jpg",
+    "description": "Template portofolio satu layar: foto studio hijau dengan nama besar di belakang model, tulisan tangan \"motion-design\", dan kartu ID yang berayun. Saat di-scroll, kamera menyelam ke dalam laptop, lalu layarnya memutar video karya lengkap dengan tiket judul, deskripsi, dan tombol prev/next. Dibuat dalam satu file HTML dengan CSS dan JavaScript tanpa framework, responsif di HP dan desktop, nama, foto, teks, dan daftar karya bisa diganti di index.html, dan siap tayang di Cloudflare Pages atau hosting statis lainnya.",
+    "video": "/assets/uploads/haldoren-loop.mp4",
+    "preview": "https://haldoren.pages.dev/",
+    "lynk": "https://lynk.id/kris1495/575wo255qz8k",
+    "price": "29000",
+    "added": "2026-12-03",
+    "title_en": "haldoren",
+    "description_en": "A one-screen portfolio template: a green studio photo with a giant name behind the model, a handwritten \"motion-design\" and a swinging ID badge. Scroll and the camera dives into the laptop, whose screen then plays your work videos with a title ticket, a short description and prev/next buttons. Built as a single HTML file with CSS and JavaScript and no framework, responsive on phone and desktop, with the name, photo, copy and work list editable in index.html, and ready for Cloudflare Pages or any static host."
   }
 ]
