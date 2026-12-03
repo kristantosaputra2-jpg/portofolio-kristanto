@@ -1,26 +1,26 @@
+/* =====================================================================
+   BOOTSTRAP — memuat isi portofolio dari file JSON (tanpa database).
+   - content/portfolio.id.json / portfolio.en.json  → isi halaman
+   - karya/template.json                             → modul Template Design
+   Bahasa dipilih oleh js/i18n.js (window.FOLIO_LANG).
+   ===================================================================== */
 import {mountSupport} from './support.js';
 window.__folioBoot=true;
+const getJSON=async path=>{const r=await fetch(path,{cache:'no-cache'});if(!r.ok)throw new Error(path);return r.json();};
 (async()=>{
- if(location.hash==='#admin') { location.replace('/admin.html');return; }
- document.addEventListener('folio:admin',()=>location.assign('/admin.html'));
- window.addEventListener('hashchange',()=>{if(location.hash==='#admin') location.assign('/admin.html');});
- const preview=new URLSearchParams(location.search).get('preview');
- try {
-  const response=await fetch(preview==='portfolio'?'/api/admin/items/portfolio':'/api/public',{credentials:'same-origin',cache:'no-store'});
-  if(!response.ok) throw new Error('Konten online belum tersedia');
-  const result=await response.json();
-  const data=preview==='portfolio'?result.item.draft:result.items.find(x=>x.kind==='portfolio')?.content;
-  if(data) window.SITE=data;
-  if(preview==='portfolio') { const b=document.createElement('div'); b.className='preview-banner';b.textContent='Pratinjau draf privat — belum diterbitkan'; document.body.prepend(b); }
- } catch {
-  if(preview) { document.body.classList.remove('loading');document.getElementById('app').textContent='Pratinjau privat memerlukan login admin dan server aktif.';return; }
+ const lang=window.FOLIO_LANG==='en'?'en':'id';
+ let site;
+ try { site=await getJSON('content/portfolio.'+lang+'.json'); }
+ catch { try { site=await getJSON('content/portfolio.id.json'); } catch { site=null; } }
+ if(!site){
+  document.body.classList.remove('loading');
+  document.getElementById('app').innerHTML='<p style="padding:40px;font-family:sans-serif;max-width:560px">Isi portofolio belum bisa dimuat. Kalau sedang membuka file langsung dari folder, jalankan <b>Buka-Lokal.cmd</b> lalu buka alamat yang muncul.<br><br>Content could not be loaded. If you opened the file directly, run <b>Buka-Lokal.cmd</b> instead.</p>';
+  return;
  }
- const s=document.createElement('script');s.src='js/main.js?v=care-tags-1';s.onload=()=>{
-  const menu=document.getElementById('menu');if(menu){const link=document.createElement('a');link.href='/berbagi.html';link.textContent='Berbagi';menu.append(link);}
-  const footer=document.querySelector('#footer nav');if(footer){const link=document.createElement('a');link.href='/berbagi.html';link.textContent='Berbagi';footer.append(link);}
-  if(footer){const admin=document.createElement('a');admin.href='/admin';admin.textContent='Admin';admin.setAttribute('aria-label','Login Admin');footer.append(admin);}
-  const contact=document.getElementById('contact');
-  if(contact){const section=document.createElement('section');section.className='share-intro wrap';section.innerHTML='<span class="share-note">Dari meja kerja, untuk dipakai bersama.</span><h2>Belajar, mencoba, berbagi.</h2><p>Tutorial, prompt yang bisa disesuaikan, dan akses proyek terbuka.</p><a class="btn" href="/berbagi.html">Jelajahi Berbagi ↗</a>';contact.before(section);}
+ window.SITE=site;
+ try { const t=await getJSON('karya/template.json'); window.TEMPLATES=Array.isArray(t)?t:(t.templates||[]); } catch { window.TEMPLATES=[]; }
+ if(site.meta){ document.title=site.meta.title||document.title; const d=document.querySelector('meta[name="description"]'); if(d&&site.meta.description) d.setAttribute('content',site.meta.description); }
+ const s=document.createElement('script');s.src='js/main.js?v=v3-1';s.onload=()=>{
   mountSupport(window.SITE.support,document.getElementById('footer'));
  };s.onerror=()=>{document.body.classList.remove('loading');document.getElementById('app').textContent='File tampilan tidak dapat dimuat.';};document.body.append(s);
 })();

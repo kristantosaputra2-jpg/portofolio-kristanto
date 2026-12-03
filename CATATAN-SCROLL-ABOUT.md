@@ -83,3 +83,12 @@ Sudah dicek di laptop 1440px, HP 390px, mode tanpa animasi, dan saat dibuka deng
 - Langkah 01 sekarang menampilkan nama lengkap **KRISTANTO SAPUTRA** dengan S.Pd. tulisan tangan. Sebutan "Tot" sudah dihapus.
 - Langkah 02: catatan diganti jadi "sekaligus guru di pedalaman Kalimantan". Paragrafnya: Guru Pendidikan Agama Kristen yang mengajar Matematika serta Koding & Kecerdasan Artifisial.
 - Langkah 05: angkanya sekarang **2025 Gemini Educator · 2026 ZEP Quiz Global Ambassador · 25+ proyek · 5 tahun memimpin sekolah**. Angka ini disimpan di `scroll-story.js` (bagian `stats`), jadi tidak tertimpa data dashboard.
+
+## Update v3
+
+Admin lama sudah dihapus. Sejak v3:
+- Teks scroll video ada di Pages CMS → **Portofolio → Tentang saya → Langkah cerita** (file `public/content/portfolio.<bahasa>.json`), bukan lagi di `js/scroll-story.js`.
+- Nomor WhatsApp diisi di Pages CMS → **Kontak → Media sosial → WhatsApp**.
+- Tema gelap dibuat lebih terang: latar `#302a23`, lampu lebih lebar dan hangat.
+
+Lihat README.md dan PANDUAN-PAGES-CMS.md.

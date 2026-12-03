@@ -1,11 +1,13 @@
 {
-  "name": "mrk-portfolio-berbagi",
-  "version": "2.1.0",
+  "name": "kristanto-portfolio",
+  "version": "3.0.0",
   "private": true,
   "type": "module",
-  "engines": { "node": ">=22.13.0" },
+  "engines": {
+    "node": ">=22.13.0"
+  },
   "scripts": {
-    "start": "node backend/server.mjs",
+    "start": "node scripts/serve.mjs",
     "test": "node --test tests/*.test.mjs",
     "check": "node scripts/check.mjs",
     "build": "node scripts/check.mjs"

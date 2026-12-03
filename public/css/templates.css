@@ -1,0 +1,84 @@
+/* =====================================================================
+   TEMPLATE DESIGN — gaya kartu & popup pratinjau (lihat js/templates.js)
+   Kartu dibuat senada dengan kartu "Proyek unggulan".
+   ===================================================================== */
+#templates{padding-top:40px}
+
+/* filter Semua / Gratis / Premium (senada dengan filter karya) */
+.tp-tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:40px}
+.tp-tabs button{font-weight:600;font-size:13px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);border-radius:999px;padding:6px 14px;cursor:pointer;transition:background .2s,color .2s}
+.tp-tabs button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.tp-tabs sup{font-size:10px;margin-left:3px;opacity:.7}
+
+/* grid kotak-kotak */
+.tp-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px 30px}
+@media (max-width:1000px){.tp-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:580px){.tp-grid{grid-template-columns:1fr;gap:34px}}
+
+.tp-card{--r:0deg;--ink:#161616;--ink-2:#4b4b4b;--muted:#6f6a62;position:relative;display:flex;flex-direction:column;background:#fbfaf7;color:#161616;
+  padding:10px 10px 14px;box-shadow:var(--shadow);rotate:var(--r);transition:rotate .4s var(--spring),translate .4s var(--spring),box-shadow .3s}
+.tp-card:nth-child(4n+1){--r:-1.1deg}.tp-card:nth-child(4n+2){--r:.8deg}.tp-card:nth-child(4n+3){--r:-.5deg}.tp-card:nth-child(4n+4){--r:1.2deg}
+.tp-card:hover{rotate:0deg;translate:0 -6px;box-shadow:0 2px 2px rgba(0,0,0,.06),0 18px 30px -12px rgba(0,0,0,.35)}
+.tp-card[hidden]{display:none}
+.tp-card .tape{top:-11px;left:50%;transform:translateX(-50%) rotate(-2deg)}
+
+.tp-thumb{position:relative;display:block;width:100%;aspect-ratio:16/10;padding:0;border:0;background:#e9e5da;overflow:hidden;cursor:zoom-in}
+.tp-thumb img{width:100%;height:100%;object-fit:cover;object-position:top center;display:block;transition:scale .6s var(--ease)}
+.tp-card:hover .tp-thumb img{scale:1.04}
+.tp-noimg{display:grid;place-items:center;height:100%;font-family:var(--hand);font-size:22px;color:#6f6a62}
+.tp-peek{position:absolute;inset:auto 10px 10px auto;display:flex;align-items:center;gap:6px;padding:6px 12px;border-radius:999px;background:rgba(22,22,22,.82);color:#fff;font-size:12.5px;font-weight:600;
+  opacity:0;translate:0 6px;transition:opacity .3s,translate .3s}
+.tp-peek svg{width:15px;height:15px}
+.tp-card:hover .tp-peek,.tp-thumb:focus-visible .tp-peek{opacity:1;translate:0 0}
+
+.tp-tags{position:absolute;left:10px;top:10px;display:flex;gap:6px;flex-wrap:wrap}
+.tp-badge{display:inline-flex;align-items:center;gap:4px;padding:4px 10px;border-radius:999px;font-size:12px;font-weight:700;border:1.4px solid #161616;box-shadow:2px 2px 0 #161616}
+.tp-badge svg{width:13px;height:13px}
+.tp-prem{background:#f4d35e;color:#161616}
+.tp-free{background:#c9e9d3;color:#0e4a26}
+.tp-new{background:var(--red);color:#fff;border-color:#161616;rotate:-4deg;font-family:var(--hand);font-size:14px;font-weight:400}
+
+.tp-body{padding:14px 6px 0;flex:1}
+.tp-body h3{font-family:var(--head);font-weight:800;font-size:20px;line-height:1.2}
+.tp-body p{font-size:14.5px;line-height:1.55;color:#4b4b4b;margin-top:6px}
+.tp-body .tp-price{font-family:var(--hand);font-size:22px;color:#161616;margin-top:8px}
+
+.tp-actions{display:flex;flex-wrap:wrap;gap:8px;padding:14px 6px 0}
+.tp-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:9px 14px;border:1.6px solid #161616;border-radius:8px;background:#fbfaf7;color:#161616;
+  font-weight:700;font-size:13.5px;text-decoration:none;cursor:pointer;box-shadow:2px 2px 0 #161616;transition:translate .15s,box-shadow .15s,background .2s}
+.tp-btn svg{width:16px;height:16px}
+.tp-btn:hover{translate:-1px -1px;box-shadow:3px 3px 0 #161616}
+.tp-dl{background:#c9e9d3}
+.tp-buy{background:#f4d35e}
+.tp-note{align-self:center;font-family:var(--hand);font-size:16px;color:#6f6a62}
+
+/* ---------- popup pratinjau ---------- */
+html.tp-lock,html.tp-lock body{overflow:hidden}
+.tp-modal{position:fixed;inset:0;z-index:200;display:grid;place-items:center;padding:20px}
+.tp-modal[hidden]{display:none}
+.tp-shade{position:absolute;inset:0;background:rgba(18,15,12,.72)}
+.tp-box{position:relative;display:flex;flex-direction:column;width:min(1240px,100%);height:min(92vh,960px);background:#fbfaf7;color:#161616;
+  border:1.6px solid #161616;box-shadow:6px 6px 0 #161616;border-radius:10px;overflow:hidden}
+.tp-bar{display:flex;align-items:center;gap:12px;padding:10px 12px;border-bottom:1.6px solid #161616;background:#f3efe5;flex-wrap:wrap}
+.tp-title{font-family:var(--head);font-size:17px;flex:1;min-width:120px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tp-mode{display:inline-flex;border:1.4px solid #161616;border-radius:999px;overflow:hidden}
+.tp-mode button{border:0;background:transparent;padding:5px 12px;font-size:13px;font-weight:600;cursor:pointer;color:#161616}
+.tp-mode button[aria-pressed="true"]{background:#161616;color:#fbfaf7}
+.tp-bar-act{display:flex;align-items:center;gap:8px}
+.tp-x{width:36px;height:36px;border:1.6px solid #161616;border-radius:8px;background:#fff;font-size:16px;cursor:pointer;color:#161616}
+.tp-stage{position:relative;flex:1;display:flex;flex-direction:column;align-items:center;background:#e9e5da;padding:14px;min-height:0}
+.tp-frame-wrap{position:relative;width:100%;flex:1;min-height:0;background:#fff;border:1px solid rgba(0,0,0,.15);transition:width .4s var(--ease)}
+.tp-phone .tp-frame-wrap{width:390px;max-width:100%;border-radius:22px;border:8px solid #161616}
+.tp-frame-wrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#fff;opacity:0;transition:opacity .3s}
+.tp-loaded .tp-frame-wrap iframe{opacity:1}
+.tp-loading{position:absolute;inset:0;display:grid;place-items:center;font-family:var(--hand);font-size:20px;color:#6f6a62}
+.tp-hint{font-size:12px;color:#6f6a62;margin-top:8px;text-align:center}
+@media (max-width:700px){
+  .tp-modal{padding:0}
+  .tp-box{height:100%;border-radius:0;border:0;box-shadow:none}
+  .tp-title{flex-basis:100%}
+  .tp-mode{display:none}
+  .tp-bar-act{flex:1;justify-content:flex-end}
+  .tp-stage{padding:0}
+  .tp-frame-wrap{border:0}
+}

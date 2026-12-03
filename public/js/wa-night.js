@@ -8,7 +8,9 @@
    ===================================================================== */
 (function (W, D) {
   var WA_CADANGAN = '';
-  var PESAN = 'Halo Pak Kristanto, saya melihat portofolio Bapak dan ingin bertanya tentang ';
+  var PESAN = W.FOLIO_LANG === 'en'
+    ? 'Hello Mr. Kristanto, I saw your portfolio and would like to ask about '
+    : 'Halo Pak Kristanto, saya melihat portofolio Bapak dan ingin bertanya tentang ';
 
   var reduce = W.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var fine = W.matchMedia('(pointer: fine)').matches;
@@ -61,7 +63,7 @@
     }
     if (save) store.set('dd-theme', on ? 'gelap' : 'terang');
     var meta = $('meta[name="theme-color"]');
-    if (meta) meta.setAttribute('content', on ? '#2c2721' : '#e8e7e3');
+    if (meta) meta.setAttribute('content', on ? '#302a23' : '#e8e7e3');
   }
   // tombol geser: ☀ Terang | ☾ Gelap
   function lampButton() {

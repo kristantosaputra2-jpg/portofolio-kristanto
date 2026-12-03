@@ -1,5 +1,5 @@
 /* =====================================================================
-   MAIN — menyusun halaman dari window.SITE (js/data.js) + efek gerak.
+   MAIN — menyusun halaman dari window.SITE (content/portfolio.<bahasa>.json) + efek gerak.
    Bagian: 1 util · 2 template tiap section · 3 render · 4 interaksi
            5 efek scroll · 6 kursor & magnet · 7 loader & intro · 8 start
    ===================================================================== */
@@ -40,7 +40,7 @@
   }
 
   /* ---------- 2. TEMPLATE ---------- */
-  var NAV = [['home','Home'],['about','About'],['work','Work'],['expertise','Expertise'],['process','Process'],['contact','Contact']];
+  var NAV = [['home','Home'],['about','About'],['work','Work'],['templates','Template'],['expertise','Expertise'],['process','Process'],['contact','Contact']];
 
   function tHeader(){
     return '<header class="nav" id="nav"><div class="wrap">' +
@@ -87,7 +87,7 @@
   /* About = scroll video: frame video digambar ke canvas sesuai posisi scroll.
      Redaksi tiap langkah ada di js/scroll-story.js, logika scroll di js/scroll-about.js */
   function tAbout(){
-    var a = S.about, story = W.SCROLL_STORY || [];
+    var a = S.about, story = a.story || W.SCROLL_STORY || [];
     var name = esc(S.brand.first + ' ' + S.brand.last);
     var mk = function(t){ return esc(t || '').replace(/\*([^*]+)\*/g, '<span class="hl">$1</span>'); };
     var code = function(st){ return st.code ? '<span class="sa-code">' + esc(st.code) + '</span>' : ''; };
@@ -98,7 +98,7 @@
         '<h2 class="sa-mega">' + mk(st.big).replace(/\n/g, '<br>') + ' <span class="sa-deg">' + mk(st.note) + '</span></h2>' +
         '<p class="sa-text">' + mk(st.text) + '</p>'; },
       role: function(st){ return code(st) +
-        '<h2 class="sa-dev"><span class="o">' + mk(st.big[0]) + '</span><span>' + mk(st.big[1]) + '</span></h2>' +
+        (function(b){ b = Array.isArray(b) ? b : String(b || '').split('\n'); return '<h2 class="sa-dev"><span class="o">' + mk(b[0]) + '</span><span>' + mk(b[1] || '') + '</span></h2>'; })(st.big) +
         '<p class="sa-note sa-arrow">' + mk(st.note) + '</p>' +
         '<p class="sa-text">' + mk(st.text) + '</p>'; },
       offline: function(st){ return code(st) +
@@ -260,7 +260,7 @@
   function render(){
     D.title = S.meta.title || (S.brand.first + ' ' + S.brand.last);
     var md = $('meta[name="description"]'); if (md) md.setAttribute('content', S.meta.description || '');
-    $('#app').innerHTML = tHeader() + '<main>' + tHero() + tTicker() + tAbout() + tWork() + tExpertise() + tStack() + tProcess() + tContact() + '</main>' + tFooter();
+    $('#app').innerHTML = tHeader() + '<main>' + tHero() + tTicker() + tAbout() + tWork() + (W.tTemplates ? W.tTemplates() : '') + tExpertise() + tStack() + tProcess() + tContact() + '</main>' + tFooter();
     bind();
     if (W.initScrollAbout) W.initScrollAbout();
   }
