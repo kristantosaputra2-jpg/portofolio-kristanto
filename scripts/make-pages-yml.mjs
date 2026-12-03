@@ -59,6 +59,7 @@ const templateFields = [
   {name: 'title', label: 'Judul', type: 'string', required: true},
   {name: 'thumbnail', label: 'Thumbnail (screenshot, nama file tanpa spasi)', type: 'image', required: true},
   {name: 'description', label: 'Keterangan singkat', type: 'text', required: true},
+  {name: 'video', label: 'Video loop (opsional, MP4) — diputar tanpa suara di kartu menggantikan thumbnail', type: 'file', description: 'Upload video pendek. Kalau lebih dari 10 detik atau lebih dari 5 MB, GitHub otomatis memotong & mengompresnya dalam ±2 menit. Thumbnail tetap wajib (dipakai sebagai gambar awal).'},
   {name: 'preview', label: 'Link preview live (web yang sudah online, BUKAN link repo)', type: 'string', required: true, pattern: '^https://.+'},
   {name: 'repo', label: 'GRATIS → link repo GitHub publik (contoh https://github.com/USER/REPO)', type: 'string', description: 'Isi ini untuk template gratis. Tombol "Download ZIP" dibuat otomatis dari cabang main. Kosongkan kalau template premium.'},
   {name: 'lynk', label: 'PREMIUM → link Lynk.id', type: 'string', description: 'Isi ini (beserta harga) untuk template premium. Kalau terisi, template otomatis jadi Premium walau link repo juga terisi.'},

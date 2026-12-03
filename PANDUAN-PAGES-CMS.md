@@ -56,6 +56,7 @@ Pages CMS membaca formulirnya dari file `.pages.yml` di repo. Jangan menghapus f
 | Link Lynk.id + Harga | salah satu | Isi untuk **PREMIUM**. Muncul badge mahkota, harga, dan tombol **Beli**. Repo tetap private; file ZIP-nya kamu upload sendiri di Lynk.id |
 | Tanggal ditambahkan | otomatis | Terisi tanggal hari ini. Label **Baru** tampil 14 hari sejak tanggal ini |
 | Judul & keterangan English | opsional | Dipakai saat pengunjung memilih **EN**. Kalau kosong, versi Indonesia yang tampil |
+| Video loop (MP4) | opsional | Diputar tanpa suara & berulang di kartu, menggantikan thumbnail. Thumbnail tetap wajib, dipakai sebagai gambar awal |
 
 Lalu klik **Save**. Web diperbarui dalam ±1 menit.
 
@@ -66,6 +67,12 @@ Lalu klik **Save**. Web diperbarui dalam ±1 menit.
 - Filter **Semua / Gratis / Premium** dan jumlahnya dibuat otomatis. Filter yang isinya kosong tidak ditampilkan.
 - Kalau belum ada template sama sekali, bagian Template dan menunya disembunyikan.
 - Tombol **Download ZIP** mengunduh cabang **main**. Kalau repo templatenya memakai cabang lain (misalnya `master`), ganti nama cabangnya jadi `main`.
+
+**Tentang video loop:**
+- Video baru diputar saat kartunya terlihat di layar, dan berhenti saat di-scroll menjauh. Pengunjung yang memakai mode hemat data atau mematikan animasi hanya melihat thumbnail.
+- **Kompres otomatis:** setelah kamu Save, GitHub Actions memotong video jadi maksimal 10 detik, membuang suara, dan mengompres sampai ≤5 MB (format `.mov`/`.webm` diubah ke `.mp4`). Prosesnya ±2 menit. Lihat progresnya di repo → tab **Actions** → *Kompres video template*.
+- Karena itu web diperbarui dua kali: sekali setelah kamu Save, sekali lagi setelah video dikompres. Kalau videonya sangat besar (lebih dari 25 MB), pembaruan pertama bisa gagal di Cloudflare. Itu normal, pembaruan kedua dengan video yang sudah kecil akan berhasil.
+- Video harus diupload lewat formulir (bukan link dari situs lain), karena web hanya memutar video dari foldernya sendiri.
 
 **Tentang pratinjau:** sebagian situs menolak ditampilkan di dalam bingkai (iframe), dan pratinjaunya jadi kosong. Untuk kasus itu sudah ada tombol **Buka di tab baru**. Template yang di-hosting di Cloudflare Pages, GitHub Pages, atau Netlify biasanya bisa tampil normal.
 
