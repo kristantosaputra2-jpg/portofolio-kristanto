@@ -47,7 +47,7 @@ html.dd-night .dd-moon{color:#161616}
 
 /* ---------- 4. Tema gelap: meja gelap, kertas tetap terang ---------- */
 html.dd-night{
-  --bg:#2c2721; --paper:#3a332b; --red:#f0444c; --ink:#efe8db; --ink-2:#c9c0b2; --muted:#9a9084;
+  --bg:#302a23; --paper:#3d362d; --red:#f0444c; --ink:#efe8db; --ink-2:#c9c0b2; --muted:#9a9084;
   --shadow:0 1px 1px rgba(0,0,0,.3),0 10px 22px -8px rgba(0,0,0,.7);
   color-scheme:dark}
 html.dd-night body{background-color:var(--bg);
@@ -80,6 +80,6 @@ html.dd-night :is(input,select,textarea){color:#161616}
 
 /* lingkaran cahaya lampu */
 #dd-glow{position:fixed;inset:0;z-index:44;pointer-events:none;opacity:0;transition:opacity .6s;
-  background:radial-gradient(circle at var(--lx,50%) var(--ly,32%),rgba(255,214,150,.16) 0,rgba(255,200,130,.06) 25%,rgba(0,0,0,0) 45%,rgba(0,0,0,.14) 85%)}
+  background:radial-gradient(circle at var(--lx,50%) var(--ly,32%),rgba(255,220,160,.26) 0,rgba(255,206,140,.12) 28%,rgba(255,200,130,.04) 50%,rgba(0,0,0,0) 65%,rgba(0,0,0,.08) 92%)}
 html.dd-night #dd-glow{opacity:1}
 

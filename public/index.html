@@ -8,12 +8,15 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,900&family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@500&family=Hanken+Grotesk:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Patrick+Hand&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
-<link rel="stylesheet" href="css/berbagi.css">
-<link rel="stylesheet" href="css/scroll-about.css?v=care-tags-1">
-<link rel="stylesheet" href="css/process-arrows.css?v=pencil-1">
-<link rel="stylesheet" href="css/doodles.css?v=themes-1">
-<link rel="stylesheet" href="css/wa-night.css?v=themes-1">
+<link rel="stylesheet" href="css/style.css?v=v3-2">
+<link rel="stylesheet" href="css/berbagi.css?v=v3-2">
+<link rel="stylesheet" href="css/scroll-about.css?v=v3-2">
+<link rel="stylesheet" href="css/process-arrows.css?v=v3-2">
+<link rel="stylesheet" href="css/doodles.css?v=v3-2">
+<link rel="stylesheet" href="css/wa-night.css?v=v3-2">
+<link rel="stylesheet" href="css/templates.css?v=v3-2">
+<link rel="stylesheet" href="css/i18n.css?v=v3-2">
+<script src="js/i18n.js?v=v3-2"></script>
 </head>
 <body class="loading">
 <!-- filter tepi kasar untuk huruf PORTFOLIO -->
@@ -25,27 +28,18 @@
 <div id="progress"></div>
 <div id="cursor" aria-hidden="true"><span class="c-dot"></span><span class="c-ring"><em>Lihat</em></span></div>
 
-<!-- seluruh halaman disusun oleh js/main.js?v=care-tags-1 dari js/data.js -->
+<!-- seluruh halaman disusun oleh js/main.js dari content/portfolio.<bahasa>.json -->
 <div id="app"></div>
-<noscript><p style="padding:40px;font-family:sans-serif">Aktifkan JavaScript untuk melihat portofolio ini.</p></noscript>
+<noscript><p style="padding:40px;font-family:sans-serif">Aktifkan JavaScript untuk melihat portofolio ini. / Please enable JavaScript to view this portfolio.</p></noscript>
 
-<script src="js/data.js"></script>
-<script src="js/thumbs.js"></script>
-<script src="js/scroll-story.js?v=care-tags-1"></script>
-<script src="js/scroll-about.js?v=care-tags-1"></script>
+<script src="js/thumbs.js?v=v3-2"></script>
+<script src="js/scroll-about.js?v=v3-2"></script>
+<script src="js/process-arrows.js?v=v3-2"></script>
+<script src="js/doodles.js?v=v3-2"></script>
+<script src="js/wa-night.js?v=v3-2"></script>
+<script src="js/templates.js?v=v3-2"></script>
 
-<script type="module" src="js/bootstrap.js?v=care-tags-1"></script>
-<script>
-/* Cadangan: kalau index.html dibuka dengan klik dua kali (file://), browser memblokir
-   bootstrap.js. Setelah 2,5 detik, tampilan dimuat langsung dari js/data.js. */
-setTimeout(function(){
-  if (window.__folioBoot || document.querySelector('script[src="js/main.js?v=care-tags-1"]')) return;
-  var s=document.createElement('script'); s.src='js/main.js?v=care-tags-1'; document.body.appendChild(s);
-}, 2500);
-</script>
+<script type="module" src="js/bootstrap.js?v=v3-2"></script>
 
-<script src="js/process-arrows.js?v=pencil-1"></script>
-<script src="js/doodles.js?v=themes-1"></script>
-<script src="js/wa-night.js?v=themes-1"></script>
 </body>
 </html>

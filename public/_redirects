@@ -1,1 +1,5 @@
-/admin/ /admin 301
+/admin / 301
+/admin/* / 301
+/admin.html / 301
+/berbagi / 301
+/berbagi.html / 301

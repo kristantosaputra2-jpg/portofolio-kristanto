@@ -1,0 +1,1018 @@
+{
+  "meta": {
+    "title": "Kristanto Saputra — Educator & Digital Solutions Designer",
+    "description": "Portfolio of Kristanto Saputra (Mr.K), a teacher in remote Katingan, Central Kalimantan, Indonesia, who designs school apps, STEM learning media, and offline-first systems built from real classroom needs."
+  },
+  "brand": {
+    "first": "Kristanto",
+    "last": "Saputra",
+    "degree": "S.Pd.",
+    "tag": "PORTFOLIO",
+    "role": "Teacher & Digital Solutions Designer",
+    "cta": "Contact me"
+  },
+  "hero": {
+    "annos": [
+      {
+        "title": "School Systems",
+        "text": "QR attendance, grades, report cards, offline exams...."
+      },
+      {
+        "title": "Learning & STEM",
+        "text": "Numeracy simulations, block coding, the PIJAR method...."
+      },
+      {
+        "title": "AI & Android",
+        "text": "AI agents, Kotlin apps, AI for the classroom...."
+      }
+    ],
+    "nameSub": "Katingan – Central Kalimantan · Mr.K",
+    "todoTitle": "Today's to-do:",
+    "todo": [
+      {
+        "text": "QR attendance",
+        "done": true
+      },
+      {
+        "text": "test with no signal",
+        "done": true
+      },
+      {
+        "text": "more coffee!",
+        "done": false
+      }
+    ],
+    "quote": "“What matters is it keeps working when the signal drops.”",
+    "quoteBy": "— a note on the teacher's desk",
+    "openTitle": "Open to collaboration",
+    "openSub": "School systems · Training\nAI & Coding — 2027",
+    "badge": "OPEN TO COLLAB • 2026 • MR.K •",
+    "scroll": "Scroll to explore"
+  },
+  "ticker": {
+    "words": [
+      "SCHOOL SYSTEMS",
+      "MEDIA STEM",
+      "OFFLINE-FIRST",
+      "AI IN EDUCATION",
+      "ANDROID",
+      "CODING"
+    ],
+    "phrases": [
+      "keeps working when the signal drops",
+      "built from a real classroom",
+      "status written honestly",
+      "student data protected",
+      "coffee is the fuel"
+    ],
+    "speed": 90
+  },
+  "about": {
+    "label": "About me",
+    "hello": "Hello,",
+    "prefix": "I'm",
+    "tags": [
+      "School Systems",
+      "STEM Media",
+      "Offline-first",
+      "AI in Education",
+      "Android",
+      "Public Services",
+      "Digital Health"
+    ],
+    "tools": [],
+    "stats": [
+      {
+        "value": "5",
+        "label": "Years leading a school (2020–2025)"
+      },
+      {
+        "value": "25+",
+        "label": "Digital projects & designs"
+      },
+      {
+        "value": "2026",
+        "label": "ZEP Quiz Global Ambassador"
+      }
+    ],
+    "story": [
+      {
+        "layout": "hello",
+        "code": "// about-me",
+        "kicker": "Hello, I'm",
+        "big": "Kristanto\nSaputra",
+        "note": "S.Pd.",
+        "text": "I *build for the web*: from clean profile pages to systems people use every day."
+      },
+      {
+        "layout": "role",
+        "code": "<role>",
+        "big": "Web\nDeveloper",
+        "note": "and a teacher in remote Kalimantan",
+        "text": "I trained as a Christian Religious Education teacher, but at SMP Negeri 5 Sanaman Mantikei I teach *Mathematics* and *Coding & Artificial Intelligence*. Outside the classroom, I design, write code, and ship apps."
+      },
+      {
+        "layout": "offline",
+        "code": "// from rural Central Kalimantan",
+        "lines": [
+          "Light.",
+          "Fast.",
+          "Works without a signal."
+        ],
+        "text": "Where I work, the power can go out and the signal can vanish at any moment. So everything I build has to hold up in the toughest conditions, and it feels even smoother in normal ones."
+      },
+      {
+        "layout": "build",
+        "code": "// what I build",
+        "title": "Not just for *schools*.",
+        "items": [
+          {
+            "k": "Business & tourism websites",
+            "v": "Step by Steph Tour, bilingual"
+          },
+          {
+            "k": "Public services",
+            "v": "SIAP Kelurahan for citizen queues; Rumah Sehat Care for health service records and medicine stock"
+          },
+          {
+            "k": "AI agents & automation",
+            "v": "Q-Sat Edu, PenaPintar AI"
+          },
+          {
+            "k": "Android apps",
+            "v": "MyStep, Lab Maya"
+          },
+          {
+            "k": "School systems",
+            "v": "Kelasku, SIMFONI, LEWU CBT"
+          },
+          {
+            "k": "Games & interactive media",
+            "v": "Math Strike Force, BlockKode"
+          }
+        ],
+        "foot": "Some are in use, some are still prototypes. I state each project's status honestly."
+      },
+      {
+        "layout": "final",
+        "lines": [
+          "Teacher in class.",
+          "Developer on screen."
+        ],
+        "stats": [
+          {
+            "value": "2025",
+            "label": "Gemini Educator"
+          },
+          {
+            "value": "2026",
+            "label": "ZEP Quiz Global Ambassador"
+          },
+          {
+            "value": "25+",
+            "label": "Digital projects & designs"
+          },
+          {
+            "value": "5",
+            "label": "Years leading a school (2020–2025)"
+          }
+        ],
+        "cta": {
+          "text": "See my work",
+          "href": "#work"
+        }
+      }
+    ]
+  },
+  "work": {
+    "label": "Selected work · 2026 review",
+    "title": "Featured",
+    "titleHl": "projects",
+    "intro": "Work born from real needs. Click a project to see the problem, the solution, and the tech behind it.",
+    "filters": [
+      {
+        "key": "sekolah",
+        "label": "School"
+      },
+      {
+        "key": "belajar",
+        "label": "Learning"
+      },
+      {
+        "key": "ai",
+        "label": "AI"
+      },
+      {
+        "key": "android",
+        "label": "Android"
+      },
+      {
+        "key": "web",
+        "label": "Web & Services"
+      }
+    ],
+    "projects": [
+      {
+        "image": "assets/projects/step-by-steph/view-1.png",
+        "link": "",
+        "ai": "",
+        "title": "Step by Steph Tour",
+        "sub": "Bilingual Lombok tourism website",
+        "cats": [
+          "web"
+        ],
+        "thumb": "steph",
+        "deco": "pin",
+        "statusType": "dev",
+        "status": "",
+        "platform": "Website",
+        "problem": "A tour operator needed a website that wins the trust of both local and international travelers.",
+        "solution": "Destination info, tour packages, a gallery, and contact/booking in Indonesian and English.",
+        "users": "Travelers, tour operators",
+        "stack": "WordPress · Elementor",
+        "note": "Paid client project.",
+        "images": [
+          {
+            "src": "assets/projects/step-by-steph/view-2.png",
+            "alt": "Step by Steph Tour — website view 2"
+          },
+          {
+            "src": "assets/projects/step-by-steph/view-3.png",
+            "alt": "Step by Steph Tour — website view 3"
+          },
+          {
+            "src": "assets/projects/step-by-steph/view-4.png",
+            "alt": "Step by Steph Tour — website view 4"
+          },
+          {
+            "src": "assets/projects/step-by-steph/view-5.png",
+            "alt": "Step by Steph Tour — website view 5"
+          }
+        ]
+      },
+      {
+        "title": "Web SMPN 7 Katingan Hilir",
+        "sub": "School profile website",
+        "cats": [
+          "web",
+          "sekolah"
+        ],
+        "thumb": "sekolah",
+        "image": "",
+        "deco": "pin",
+        "statusType": "dev",
+        "status": "",
+        "platform": "Website",
+        "problem": "The school needed an official online presence for its profile, news, gallery, and announcements.",
+        "solution": "A lightweight school profile website that's easy to update.",
+        "users": "The public, students, parents, the school",
+        "stack": "HTML/CSS/JS · planned .sch.id domain",
+        "ai": "",
+        "note": "Still in development; not officially live yet.",
+        "link": "",
+        "images": [
+          {
+            "src": "assets/projects/12-smpn7-program.png",
+            "alt": "SMP Negeri 7 Katingan Hilir programs"
+          },
+          {
+            "src": "assets/projects/12-smpn7-hero.png",
+            "alt": "SMP Negeri 7 Katingan Hilir home page"
+          }
+        ]
+      },
+      {
+        "title": "Rumah Sehat Care",
+        "sub": "Health service records and inventory",
+        "cats": [
+          "web"
+        ],
+        "thumb": "klinik",
+        "deco": "pin",
+        "statusType": "proto",
+        "status": "Preview with sample data",
+        "platform": "Web app",
+        "problem": "Health workers need one place to record patient services, posyandu (community child-health) sessions, pregnant mothers, and the stock of medicines and equipment.",
+        "solution": "A service dashboard, patient records, child growth charts, stock monitoring, and reports in one interface.",
+        "users": "Rumah Sehat health workers",
+        "stack": "",
+        "ai": "",
+        "note": "Screenshots use sample-data mode. Operational use has not been confirmed.",
+        "link": "",
+        "image": "assets/projects/rumah-sehat-care/view-1.png",
+        "images": [
+          {
+            "src": "assets/projects/rumah-sehat-care/view-2.png",
+            "alt": "Rumah Sehat Care — service statistics"
+          },
+          {
+            "src": "assets/projects/rumah-sehat-care/view-3.png",
+            "alt": "Rumah Sehat Care — child posyandu (health check-ups)"
+          },
+          {
+            "src": "assets/projects/rumah-sehat-care/view-4.png",
+            "alt": "Rumah Sehat Care — medicines and medical equipment"
+          }
+        ]
+      },
+      {
+        "title": "SIAP Kelurahan",
+        "sub": "Queueing & guidance for public services",
+        "cats": [
+          "web"
+        ],
+        "thumb": "layanan",
+        "image": "",
+        "deco": "tape",
+        "statusType": "concept",
+        "status": "",
+        "platform": "Web",
+        "problem": "Residents need to know service requirements and have a confirmed queue spot before coming to the village office.",
+        "solution": "A digital front desk: choose a service → take a queue number → get called by staff → reports for the village head.",
+        "users": "Residents, staff, village head",
+        "stack": "Planned: HTML/CSS/JS · Cloudflare Pages · Supabase",
+        "ai": "",
+        "note": "Still a project brief and detailed design, not an official service yet.",
+        "link": "",
+        "images": [
+          {
+            "src": "assets/projects/13-siap-kelurahan-beranda-mobile.jpeg",
+            "alt": "SIAP Kelurahan — latest service home page from a user."
+          },
+          {
+            "src": "assets/projects/13-siap-kelurahan-login-mobile.jpeg",
+            "alt": "SIAP Kelurahan — latest login screen from a user."
+          },
+          {
+            "src": "assets/projects/13-siap-kelurahan-logo.png",
+            "alt": "SIAP Kelurahan — logo from the project source."
+          }
+        ]
+      },
+      {
+        "title": "Q-Sat Edu",
+        "sub": "3D virtual office with 10 AI agents",
+        "cats": [
+          "ai"
+        ],
+        "thumb": "qsat",
+        "image": "",
+        "deco": "tape",
+        "statusType": "proto",
+        "status": "",
+        "platform": "Local 3D web + Windows backend",
+        "problem": "Managing many projects alone needs a “team” to share the work with.",
+        "solution": "A 3D workspace where 10 virtual AI agents help with coordination, meetings, and project tracking, connected to a Telegram bot.",
+        "users": "Project managers",
+        "stack": "Three.js · local backend · Telegram Bot API · Cloudflare Workers",
+        "ai": "AI router (Gemini, Groq, NVIDIA) + a local Qwen model, integrated step by step",
+        "note": "These are virtual agents, not human staff. Not every AI route is active at the same time.",
+        "link": "",
+        "images": [
+          {
+            "src": "assets/projects/09-qsat-kantor-3d.png",
+            "alt": "Q-Sat Edu — screenshot of a saved version of the 3D office."
+          },
+          {
+            "src": "assets/projects/09-qsat-logo.png",
+            "alt": "Q-Sat Edu — logo from the project source."
+          }
+        ]
+      },
+      {
+        "title": "Kelasku",
+        "sub": "Digital classroom administration",
+        "cats": [
+          "sekolah",
+          "web"
+        ],
+        "thumb": "kelasku",
+        "image": "",
+        "deco": "tape",
+        "statusType": "live",
+        "status": "",
+        "platform": "Web",
+        "problem": "Attendance, grades, and student notes were still handwritten and ate up teachers' time.",
+        "solution": "A web app with student QR cards for attendance, grades, assignments, behavior notes, and automatic summaries.",
+        "users": "Teachers, homeroom teachers, students",
+        "stack": "HTML/CSS/JS · Supabase (PostgreSQL) · Cloudflare Pages · GitHub",
+        "ai": "",
+        "note": "Already used in class. The latest version is still being refined.",
+        "link": "",
+        "images": [
+          {
+            "src": "assets/projects/01-kelasku-dashboard-mobile-terbaru.jpeg",
+            "alt": "Kelasku — latest dashboard from a user; replaces the old Kelasku preview."
+          }
+        ]
+      },
+      {
+        "title": "LEWU CBT",
+        "sub": "Digital exams without internet",
+        "cats": [
+          "sekolah",
+          "belajar"
+        ],
+        "thumb": "lewu",
+        "image": "",
+        "deco": "tape",
+        "statusType": "proto",
+        "status": "",
+        "platform": "Local web (LAN) + Windows laptop",
+        "problem": "Online exams fail the moment the signal drops.",
+        "solution": "The teacher's laptop becomes the server and students take exams in a browser over local Wi-Fi. Kelasku QR login, multiple-choice/short-answer/essay questions, monitoring, export, and backup.",
+        "users": "Teachers/proctors, junior high students",
+        "stack": "Node.js · Express · SQLite · Wi-Fi router",
+        "ai": "",
+        "note": "QR login works. A full-class simultaneous test is not finished yet.",
+        "link": "",
+        "images": [
+          {
+            "src": "assets/projects/04-lewu-ruang-siswa.png",
+            "alt": "LEWU CBT — full screenshot of the student page."
+          },
+          {
+            "src": "assets/projects/04-lewu-maskot.png",
+            "alt": "LEWU CBT — mascot from the project documentation."
+          }
+        ]
+      },
+      {
+        "image": "",
+        "link": "",
+        "ai": "Local AI model on a laptop, no internet",
+        "title": "ThinkLab",
+        "sub": "Offline learning AI on a local network",
+        "cats": [
+          "ai",
+          "belajar"
+        ],
+        "thumb": "thinklab",
+        "deco": "pin",
+        "statusType": "live",
+        "status": "",
+        "platform": "Windows laptop server + phone browser (LAN)",
+        "problem": "Students in remote areas deserve to learn with AI too, even when the school has no internet.",
+        "solution": "An AI tutor that runs on a school laptop and is accessed by students over local Wi-Fi. It has a 3D avatar, a lightweight mode for phones, QR-card login, and a teacher dashboard.",
+        "users": "Students, teachers, school admins",
+        "stack": "Windows installer · local Wi-Fi network · client-side 3D web",
+        "note": "Started from a PRD; version 0.4 now runs. Next: a version for schools that don't have QR cards yet.",
+        "images": [
+          {
+            "src": "assets/projects/03-thinklab-ikon.png",
+            "alt": "ThinkLab — icon from the app build. Original resolution is 192 px; don't enlarge it for a hero."
+          }
+        ]
+      },
+      {
+        "title": "SMP Negeri 5 Sanaman Mantikei",
+        "sub": "School profile website",
+        "cats": [
+          "sekolah",
+          "web"
+        ],
+        "thumb": "ide",
+        "image": "assets/projects/smpn5.png",
+        "deco": "pin",
+        "statusType": "proto",
+        "status": "",
+        "platform": "Website",
+        "problem": "School information and documentation needed to live on one website.",
+        "solution": "A school profile website with profile, academics, gallery, news, and contact pages.",
+        "users": "The school community and the public",
+        "stack": "HTML / CSS / JavaScript",
+        "ai": "",
+        "note": "Screens taken from the local project source. Publication status not yet verified.",
+        "link": ""
+      },
+      {
+        "title": "Lab Maya Air dan Api",
+        "sub": "Numeracy simulations of floods & peat fires",
+        "cats": [
+          "belajar",
+          "android"
+        ],
+        "thumb": "labmaya",
+        "image": "",
+        "deco": "pin",
+        "statusType": "live",
+        "status": "",
+        "platform": "Android (APK)",
+        "problem": "Integers feel abstract, yet floods and peat fires are part of students' daily lives in Kalimantan.",
+        "solution": "Simulations of water levels, flood alarms, peat water, fires, and haze, so students learn numeracy from their own context.",
+        "users": "Junior high students, teachers",
+        "stack": "Interactive media · Android APK",
+        "ai": "",
+        "note": "The APK is installed on phones. The final feature scope and APK packaging steps are being documented.",
+        "link": "",
+        "images": [
+          {
+            "src": "assets/projects/02-lab-maya-beranda-mobile-terbaru.jpeg",
+            "alt": "Lab Maya Air dan Api — latest home screen from a user; replaces the old home screenshot."
+          },
+          {
+            "src": "assets/projects/02-lab-maya-ikon.png",
+            "alt": "Lab Maya Air dan Api — app icon."
+          },
+          {
+            "src": "assets/projects/02-lab-maya-pilihan-aktivitas.jpeg",
+            "alt": "Lab Maya Air dan Api — Numbers, Algebra, and Equations & Inequalities menus, from a user."
+          }
+        ]
+      },
+      {
+        "image": "",
+        "link": "",
+        "ai": "SIMFONI Intelligence: analyzes student progress, program effectiveness, and progress toward the school's vision and mission, then gives data-driven recommendations",
+        "title": "SIMFONI",
+        "sub": "AI-powered integrated school management",
+        "cats": [
+          "sekolah",
+          "ai"
+        ],
+        "thumb": "simfoni",
+        "deco": "tape",
+        "statusType": "concept",
+        "status": "",
+        "platform": "Web + AI",
+        "problem": "School data is scattered across many places, making it hard to see student progress and progress toward the school's vision and mission as a whole.",
+        "solution": "One platform for administration, student data, QR attendance, learning, assessment, daily journals, character building, literacy and numeracy, extracurriculars, school programs, and communication with parents.",
+        "users": "Principals, teachers, homeroom teachers, students, parents, school staff",
+        "stack": "Web · architecture in progress",
+        "note": "An integrated education management and operations information system. Designed for SMP Negeri 7 Katingan Hilir; a standalone app, separate from Kelasku."
+      },
+      {
+        "image": "",
+        "link": "",
+        "ai": "Gemini API",
+        "title": "PenaPintar AI",
+        "sub": "AI-powered exam question generator",
+        "cats": [
+          "ai"
+        ],
+        "thumb": "pena",
+        "deco": "tape",
+        "statusType": "dev",
+        "status": "",
+        "platform": "Web app",
+        "problem": "Writing exam questions takes a long time, and teachers already have a lot on their plates.",
+        "solution": "Helps teachers generate exam questions with generative AI, cutting the time it takes to write them.",
+        "users": "Teachers",
+        "stack": "Python · Streamlit",
+        "note": "The interface is still being updated."
+      },
+      {
+        "title": "BlockKode",
+        "sub": "Block coding + tug-of-war quiz",
+        "cats": [
+          "belajar",
+          "web"
+        ],
+        "thumb": "blockkode",
+        "image": "",
+        "deco": "tape",
+        "statusType": "dev",
+        "status": "",
+        "platform": "Web (touchscreen/IFP)",
+        "problem": "Beginners need a friendly way to understand coding logic.",
+        "solution": "A visual block-based coding playground, plus a two-team tug-of-war quiz to play in front of the class.",
+        "users": "Beginner students",
+        "stack": "HTML · CSS · JavaScript",
+        "ai": "",
+        "note": "Already built. Testing and publishing are still being checked.",
+        "link": ""
+      },
+      {
+        "title": "MyStep",
+        "sub": "Goals & habits app",
+        "cats": [
+          "android"
+        ],
+        "thumb": "mystep",
+        "image": "",
+        "deco": "pin",
+        "statusType": "proto",
+        "status": "",
+        "platform": "Native Android",
+        "problem": "Needed one simple place for goals, habits, and daily tasks.",
+        "solution": "An Android app to manage goals, habits, routines, and tasks, and track progress.",
+        "users": "Personal users",
+        "stack": "Kotlin · Jetpack Compose · Android Studio · Gradle",
+        "ai": "",
+        "note": "The build runs on the Android emulator. Testing on a real phone comes next; not on the Play Store yet.",
+        "link": ""
+      },
+      {
+        "title": "PIJAR",
+        "sub": "Mathematical Debugging — a 5-step method",
+        "cats": [
+          "belajar"
+        ],
+        "thumb": "pijar",
+        "image": "",
+        "deco": "pin",
+        "statusType": "proto",
+        "status": "",
+        "platform": "Method + module",
+        "problem": "Reasoning and numeracy need a habit of testing and fixing, not just memorizing formulas.",
+        "solution": "Five steps: Understand the Problem → Identify & Predict → Run & Test → Analyze & Fix → Reflect & Replicate. Wrong answers are treated like bugs that can be fixed.",
+        "users": "Junior high teachers and students",
+        "stack": "Learning design · modules · Lab Maya",
+        "ai": "",
+        "note": "PIJAR is a method, not an app. Evidence of its impact is being collected.",
+        "link": "",
+        "images": [
+          {
+            "src": "assets/projects/10-pijar-penerapan-lab.png",
+            "alt": "PIJAR — PIJAR applied inside Lab Maya; not a separate PIJAR app."
+          },
+          {
+            "src": "assets/projects/10-pijar-lima-tahap-mobile.png",
+            "alt": "PIJAR — screenshot of the five PIJAR stages in use."
+          }
+        ]
+      },
+      {
+        "title": "Cepat Tepat Pangkat",
+        "sub": "Group quiz on exponents",
+        "cats": [
+          "belajar",
+          "web"
+        ],
+        "thumb": "ide",
+        "image": "assets/projects/pangkat.png",
+        "deco": "pin",
+        "statusType": "proto",
+        "status": "",
+        "platform": "Website",
+        "problem": "Practicing exponents needed an interactive group quiz.",
+        "solution": "An exponents quiz game with team screens.",
+        "users": "Students and math teachers",
+        "stack": "HTML / CSS / JavaScript",
+        "ai": "",
+        "note": "Screens taken from the local project source. Publication status not yet verified.",
+        "link": ""
+      },
+      {
+        "title": "Math Strike Force",
+        "sub": "Interactive math game",
+        "cats": [
+          "belajar",
+          "web"
+        ],
+        "thumb": "ide",
+        "image": "assets/projects/math-strike.png",
+        "deco": "pin",
+        "statusType": "proto",
+        "status": "",
+        "platform": "Website",
+        "problem": "Practicing arithmetic needs a variety of activities.",
+        "solution": "A robot-themed math game with addition missions.",
+        "users": "Students and math teachers",
+        "stack": "HTML / CSS / JavaScript",
+        "ai": "",
+        "note": "Screens taken from the local project source. Publication status not yet verified.",
+        "link": ""
+      }
+    ],
+    "moreLabel": "Follow the process on Instagram",
+    "moreLink": "https://instagram.com/kelasmrk",
+    "initial": 9,
+    "moreAll": "Show all work"
+  },
+  "expertise": {
+    "title": "Expertise",
+    "intro": "Three things I do and practice hands-on at school, not just in theory.",
+    "cards": [
+      {
+        "icon": "school",
+        "title": "School Systems",
+        "desc": "Tidy administration, protected student data, and systems the school can maintain itself.",
+        "items": [
+          "QR attendance, grades, report cards",
+          "Offline exams over local Wi-Fi",
+          "School profile website"
+        ],
+        "link": "See projects →",
+        "go": "sekolah"
+      },
+      {
+        "icon": "game",
+        "title": "Learning Media & STEM",
+        "desc": "Learning from students' own context, running on phones, IFPs, or with no internet.",
+        "items": [
+          "Numeracy simulations rooted in local wisdom",
+          "Block coding for beginners",
+          "The PIJAR method for reasoning"
+        ],
+        "link": "See projects →",
+        "go": "belajar"
+      },
+      {
+        "icon": "talk",
+        "title": "Speaking & Training",
+        "desc": "Sharing real experience building in remote (3T) schools.",
+        "items": [
+          "AI for teachers, used honestly & safely",
+          "Coding & AI in junior high",
+          "Building your own school apps"
+        ],
+        "link": "Invite me →",
+        "go": "contact"
+      }
+    ]
+  },
+  "stack": {
+    "label": "Tech & AI",
+    "titleHl": "Tools",
+    "title": "I use",
+    "intro": "",
+    "groups": [
+      {
+        "title": "Programming languages",
+        "note": "",
+        "items": [
+          "JavaScript",
+          "TypeScript",
+          "Python",
+          "Kotlin",
+          "Java",
+          "SQL",
+          "HTML",
+          "CSS",
+          "JSON"
+        ]
+      },
+      {
+        "title": "Backend & framework",
+        "note": "",
+        "items": [
+          "Node.js",
+          "Express.js",
+          "Flask",
+          "Three.js",
+          "API REST",
+          "Local Server"
+        ]
+      },
+      {
+        "title": "Python & desktop apps",
+        "note": "",
+        "items": [
+          "Tkinter",
+          "Pandas",
+          "PySide6",
+          "PyInstaller",
+          "Windows",
+          "PowerShell"
+        ]
+      },
+      {
+        "title": "Android & mobile",
+        "note": "",
+        "items": [
+          "Jetpack Compose",
+          "Gradle",
+          "Android Studio",
+          "Android SDK",
+          "Android Emulator",
+          "Android WebView",
+          "Capacitor",
+          "Cordova",
+          "TWA",
+          "PWA",
+          "APK"
+        ]
+      },
+      {
+        "title": "Database & cloud",
+        "note": "",
+        "items": [
+          "Supabase",
+          "PostgreSQL",
+          "SQLite",
+          "Firebase",
+          "Firestore",
+          "Firebase Authentication",
+          "Google Cloud Run",
+          "Google Cloud Secret Manager",
+          "BigQuery MCP Server"
+        ]
+      },
+      {
+        "title": "Hosting & version control",
+        "note": "",
+        "items": [
+          "GitHub",
+          "Git",
+          "GitHub Actions",
+          "Cloudflare Pages",
+          "Cloudflare Workers",
+          "WordPress",
+          "Elementor"
+        ]
+      },
+      {
+        "title": "AI & model",
+        "note": "",
+        "items": [
+          "ChatGPT",
+          "ChatGPT Work",
+          "OpenAI API",
+          "Google Gemini",
+          "Gemini API",
+          "Google AI Studio",
+          "Gemini Canvas",
+          "Groq API",
+          "NVIDIA AI API",
+          "Qwen",
+          "Ollama"
+        ]
+      },
+      {
+        "title": "AI agents & automation",
+        "note": "",
+        "items": [
+          "LangChain",
+          "RAG",
+          "Google ADK",
+          "AI Agents",
+          "Multi-Agent System",
+          "Prompt Engineering",
+          "Automation"
+        ]
+      },
+      {
+        "title": "Voice & bots",
+        "note": "",
+        "items": [
+          "Whisper",
+          "Vosk",
+          "Piper TTS",
+          "Telegram Bot API",
+          "WhatsApp Business Platform"
+        ]
+      },
+      {
+        "title": "Offline schools",
+        "note": "",
+        "items": [
+          "LAN",
+          "Wi-Fi Router",
+          "Offline-First",
+          "QR Code",
+          "Tailscale"
+        ]
+      },
+      {
+        "title": "Design & documents",
+        "note": "",
+        "items": [
+          "UI/UX Design",
+          "Wireframe",
+          "Prototyping",
+          "Canva",
+          "Canva AI Code",
+          "Argon",
+          "Mermaid",
+          "Word",
+          "CSV",
+          "Excel",
+          "PDF"
+        ]
+      },
+      {
+        "title": "How I work",
+        "note": "",
+        "items": [
+          "Debugging",
+          "Testing",
+          "Deployment",
+          "Browser Developer Tools"
+        ]
+      }
+    ]
+  },
+  "process": {
+    "label": "How I work",
+    "titleHl": "6 steps",
+    "title": "from problem to solution",
+    "steps": [
+      {
+        "title": "Problem",
+        "sub": "who struggles with what?",
+        "text": "Start in the classroom: who's struggling, what devices exist, what the signal is like."
+      },
+      {
+        "title": "Idea",
+        "sub": "simple, cheap, safe",
+        "text": "Choose the simplest solution that can actually be used. Fancy features can wait."
+      },
+      {
+        "title": "Sketch",
+        "sub": "flow & screens",
+        "text": "User flows, wireframes, and data design, including who may see student data."
+      },
+      {
+        "title": "Build",
+        "sub": "code & build",
+        "text": "Build the core features with the right tools, with help from AI, and keep the code tidy on GitHub."
+      },
+      {
+        "title": "Test",
+        "sub": "on real devices",
+        "text": "Tested on real phones and laptops, including with the internet fully off. Results are recorded honestly."
+      },
+      {
+        "title": "Hand over",
+        "sub": "guides & support",
+        "text": "Demos, guides, and data backups so users can maintain it themselves."
+      }
+    ],
+    "workedGroups": [
+      {
+        "label": "Schools, institutions & clients",
+        "items": [
+          "SMPN 5 Sanaman Mantikei",
+          "SMPN 7 Katingan Hilir",
+          "SD Negeri Tumbang Kawei",
+          "Kelurahan Kasongan Lama",
+          "Klinik Lapas Kelas II Palangka Raya",
+          "Rumah Sehat Pendarawah",
+          "Step by Steph Tour",
+          "Asian Trail"
+        ]
+      },
+      {
+        "label": "Programs, training & communities",
+        "items": [
+          "ZEP Quiz · Global Ambassador 2026",
+          "Gemini for Educators",
+          "Dicoding",
+          "DBS Foundation",
+          "Baparekraf",
+          "Maju Bareng AI",
+          "Hacktiv8 Indonesia",
+          "Komunitas Dev Indonesia",
+          "Tegal.Dev"
+        ]
+      }
+    ]
+  },
+  "contact": {
+    "label": "Contact",
+    "title": "Let's work\ntogether",
+    "lead": "Want to build a system for your school, invite a speaker, or chat about AI in the classroom? Just send a message.",
+    "email": "kristantosaputra2@gmail.com",
+    "socials": {
+      "instagram": "https://www.instagram.com/kristantosaputra",
+      "tiktok": "https://www.tiktok.com/@kris_spt",
+      "youtube": "https://youtube.com/@kelas_mr.k-o8s",
+      "whatsapp": "082211229579",
+      "facebook": "https://www.facebook.com/share/1FymW6TXLf/",
+      "linkedin": "",
+      "website": "",
+      "threads": "https://www.threads.com/@kristantosaputra"
+    },
+    "formTitle": "Send a quick note",
+    "purposes": [
+      "Speaker invitation",
+      "School system/app",
+      "School website",
+      "Learning media",
+      "Other"
+    ]
+  },
+  "footer": {
+    "copy": "Kristanto Saputra · Kelas Mr.K. Made in rural Central Kalimantan.",
+    "base": "Teaching from the interior, building for Indonesia."
+  },
+  "support": {
+    "enabled": false,
+    "mode": "link",
+    "title": "Buy Me a Coffee",
+    "message": "If these notes and projects are useful, you can support their development by buying me a coffee. Support is entirely voluntary.",
+    "buttonLabel": "Buy Me a Coffee ☕",
+    "url": ""
+  },
+  "templates": {
+    "label": "Ready-to-use templates",
+    "title": "Website",
+    "titleHl": "templates",
+    "intro": "Web designs you can use right away. Click Preview to try the live version, then download the free ones or buy the premium ones.",
+    "all": "All",
+    "free": "Free",
+    "premium": "Premium",
+    "isNew": "New",
+    "preview": "Preview",
+    "download": "Download ZIP",
+    "buy": "Buy",
+    "previewOnly": "Preview only",
+    "open": "Open in new tab",
+    "close": "Close",
+    "laptop": "Laptop",
+    "phone": "Phone",
+    "loading": "Loading preview...",
+    "blocked": "If the preview stays blank, the template site doesn't allow being shown in a frame. Use Open in new tab."
+  }
+}

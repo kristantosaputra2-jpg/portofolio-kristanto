@@ -1,56 +1,71 @@
-# Portofolio Mr.K + Berbagi
+# Portofolio Kristanto Saputra (v3)
 
-Paket ZIP untuk ditinjau secara lokal. **Belum dideploy dan tidak mengubah website publik.**
+Web portofolio statis di **Cloudflare Pages + GitHub**, tanpa database dan tanpa server admin.
+Semua isi web tersimpan sebagai file JSON di repo, dan bisa diubah lewat formulir **Pages CMS** (login dengan akun GitHub).
 
-## Mulai di laptop
+## Yang baru di v3
 
-1. Ekstrak seluruh ZIP ke satu folder.
-2. Pastikan Node.js 24 LTS sudah terpasang. Tidak perlu `npm install` dan tidak ada paket berbayar.
-3. Klik dua kali **Mulai-Portofolio.cmd**. Biarkan jendela tersebut tetap terbuka.
-4. Buka **http://127.0.0.1:8787** untuk portofolio.
-5. Buka **http://127.0.0.1:8787/berbagi.html** untuk koleksi publik.
-6. Buka **http://127.0.0.1:8787/admin** untuk dashboard.
+| | Sebelumnya | Sekarang |
+|---|---|---|
+| Admin | `/admin` + database Cloudflare D1 | **Pages CMS** saja (satu tempat) |
+| Isi portofolio | Database D1 / `js/data.js` | `public/content/portfolio.id.json` + `portfolio.en.json` |
+| Halaman Berbagi | Ada (isi masih dummy) | Dihapus. `/berbagi.html` dan `/admin` dialihkan ke beranda |
+| Template Design | – | Bagian baru, data di `public/karya/template.json` |
+| Bahasa | Campur | Tombol **ID \| EN**, semua teks ikut berganti |
+| Tema gelap | Agak gelap | Meja lebih hangat, lampu lebih terang |
 
-Gunakan email **kristantosaputra2@gmail.com** dan kata sandi yang sudah Anda tentukan di percakapan. Kata sandi tidak ditulis ulang di panduan atau file publik. Akun lokal sudah disiapkan sebagai verifier bersalt di `private/admin.json`.
+Admin lama bisa dikembalikan kapan saja dari tag Git `backup-admin-lama` (lihat **PANDUAN-PAGES-CMS.md**, langkah 1).
 
-Halaman admin dan konten dinamis harus dibuka melalui server lokal; jangan membuka `index.html` dengan klik ganda. Alternatif menjalankan dari terminal: `npm start`.
+## Isi folder penting
 
-Jika port sedang dipakai, tutup jendela server lama. Untuk memilih port lain di PowerShell: `$env:PORT='8788'` lalu `npm start`; sesuaikan alamat browser.
+```
+.pages.yml                      ← konfigurasi formulir Pages CMS (dibuat otomatis)
+public/
+├── index.html
+├── content/
+│   ├── portfolio.id.json       ← isi web Bahasa Indonesia
+│   └── portfolio.en.json       ← isi web English
+├── karya/template.json         ← daftar Template Design
+├── assets/uploads/             ← gambar yang diunggah lewat Pages CMS
+├── js/  css/                   ← kode tampilan
+└── _redirects  _headers        ← pengaturan Cloudflare
+scripts/
+├── serve.mjs                   ← server lokal (npm start)
+├── check.mjs                   ← pemeriksaan (npm run check)
+└── make-pages-yml.mjs          ← membuat ulang .pages.yml
+tests/templates.test.mjs        ← tes logika Template Design (npm test)
+Buka-Lokal.cmd                  ← klik dua kali untuk membuka web di laptop (Windows)
+```
 
-## Yang tersedia
+## Membuka web di laptop
 
-- Tampilan dan 16 karya portofolio sebelumnya dipertahankan.
-- Menu Berbagi: pencarian, kategori, filter jenis, dan halaman detail dengan tautan langsung.
-- Proyek: versi, status kesiapan, perangkat, lisensi, screenshot, unduh aplikasi, demo, kode sumber, dan pelaporan masalah.
-- Tutorial: panduan tertulis, langkah berurutan, prompt siap salin, video YouTube yang dimuat setelah diklik.
-- Prompt: koleksi prompt bertahap dan formulir penyesuaian berbasis template, tanpa biaya API AI.
-- Dashboard: satu akun pemilik, tambah/edit konten, urutkan/hapus langkah, gambar, tautan, draf, pratinjau privat, terbitkan, batalkan publikasi, riwayat, dan pulihkan ke draf.
-- Portofolio utama juga dapat disunting lewat formulir dashboard, bukan hanya menu Berbagi.
+Halaman ini memuat file JSON, jadi **tidak bisa dibuka dengan klik dua kali `index.html`**. Pakai salah satu cara ini:
 
-## Contoh isi
+- **Windows:** klik dua kali **Buka-Lokal.cmd**. Browser terbuka di `http://127.0.0.1:8787`.
+- **Terminal:** `npm start`, lalu buka `http://127.0.0.1:8787`.
+- **VS Code:** klik kanan `public/index.html` → *Open with Live Server*.
 
-- Tutorial **Membuat kuis HTML dengan bantuan AI** dan **Prompt kuis HTML yang bisa disesuaikan** sudah tersedia sebagai contoh yang dapat diedit/dibatalkan publikasinya.
-- Demo kuis perkalian tersedia di `public/demo/kuis.html`.
-- File unduhan `public/demo/kuis-mandiri.html` adalah satu file HTML yang dapat dijalankan offline setelah diunduh; lisensi MIT khusus demo disertakan.
-- LEWU CBT di katalog Berbagi masih **draf**. Catatan prototipe dari portofolio dipertahankan. Tautan rilis/source dan lisensi tidak dibuat-buat. Lengkapi dan tinjau sebelum diterbitkan.
-- Tidak ada video atau repository baru yang diunggah/dibuat oleh paket ini.
+Butuh Node.js versi 22 atau lebih baru.
 
-## Data dan akses
+## Mengubah isi web
 
-Data tersimpan di `private/content.sqlite`, dibuat otomatis saat server dijalankan. Folder `private/` hanya untuk pemilik: jangan diunggah ke repository publik atau dijadikan folder situs. Server hanya melayani file dari `public/` dan mendengarkan localhost. Tidak ada pendaftaran akun umum. PIN browser lama telah dihapus dari paket ini.
+Cara termudah lewat **Pages CMS**. Langkah setup dan cara pakainya ada di **PANDUAN-PAGES-CMS.md**.
 
-Draf dan riwayat memerlukan sesi admin. Publik hanya menerima konten yang diterbitkan; mengetahui alamat dashboard saja tidak memberikan akses. Sesi memakai cookie HttpOnly, SameSite=Strict, kedaluwarsa delapan jam, dan Secure ketika memakai HTTPS. Permintaan perubahan memerlukan pemeriksaan asal serta token sesi tambahan. Percobaan login dibatasi. Kata sandi diverifikasi di server dengan salt acak dan enam putaran PBKDF2 SHA-256 masing-masing 100.000 iterasi.
+Hal yang perlu diingat:
+- Isi **Bahasa Indonesia** dan **English** ada di dua formulir terpisah. Kalau mengubah satu, ubah juga yang lain supaya kedua bahasa tetap sama isinya.
+- Setiap kali disimpan, Pages CMS membuat commit ke GitHub. Cloudflare lalu memperbarui web otomatis dalam ±1 menit.
 
-Simpan cadangan folder `private/` setelah menghentikan server agar database dan unggahan lokal ikut tercadangkan. Jangan membagikan ZIP pemilik ini sebagai source proyek open source; yang dibagikan ke publik hanya repository masing-masing aplikasi.
+## Pemeriksaan sebelum upload
 
-## Sebelum online nanti
+```bash
+npm run check   # sintaks JS + data ID/EN + data template
+npm test        # tes Template Design (gratis/premium, link ZIP, label Baru, harga)
+```
 
-Integrasi **Cloudflare Pages Functions + D1** disertakan, tetapi belum dihubungkan atau diuji pada hosting sungguhan. Tahap penyambungan satu kali dijelaskan di **PANDUAN-CLOUDFLARE.md**. Setelah tersambung, konten di dashboard dapat diterbitkan tanpa unggah kode ulang. Tetap gunakan proyek Cloudflare/domain yang sudah ada; tidak perlu membuat website atau domain baru.
+Pengaturan build di Cloudflare Pages: **Build command** `npm run build` · **Build output directory** `public`.
 
-## Pemeriksaan
+## Catatan
 
-`npm run check` memeriksa sintaks dan pemisahan konfigurasi admin. `npm test` menjalankan tes login/CSRF, pemisahan draf-publik, konflik versi, publikasi/pemulihan, serta akses gambar. Catatan verifikasi dan batas pengujian ada di **HASIL-PENGUJIAN.md**.
-
-## Dukungan Trakteer
-
-Integrasi pembayaran langsung dibatalkan atas permintaan pemilik. Di dashboard, buka Portofolio utama → Traktir Kopi, isi tautan halaman Trakteer milik Anda, lalu aktifkan jika siap. Tanpa tautan tombol tetap tersembunyi. Tidak ada QRIS atau pemrosesan uang di website.
+- Fitur sebelumnya tetap ada: scroll video Tentang saya, panah pensil, doodles, tombol WhatsApp, tema Terang/Gelap. Catatan masing-masing ada di file `CATATAN-*.md`.
+  Sejak v3, teks scroll video ada di bagian **Tentang saya → Langkah cerita** di Pages CMS (bukan lagi di `js/scroll-story.js`), dan nomor WhatsApp diisi di **Kontak → Media sosial → WhatsApp**.
+- Ada beberapa file lama yang tidak dipakai halaman (misalnya `js/app.js`, `js/studio.js`, `css/main.css`). Sengaja tidak dihapus karena bukan bagian dari admin. Boleh dihapus kalau kamu yakin tidak membutuhkannya.
