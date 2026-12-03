@@ -1,1 +1,12 @@
-[]
+[
+  {
+    "title": "Porto Ekspresi — Portofolio Kreatif 3D",
+    "thumbnail": "/assets/uploads/porto-ekspresi-thumbnail.jpg",
+    "description": "Template portofolio kreatif bertema gelap dengan karakter 3D yang berganti ekspresi, animasi interaktif, galeri visual bergerak, serta bagian profil, layanan, dan proyek. Dibangun dengan React, TypeScript, Tailwind CSS, dan Framer Motion. Responsif dan siap dipublikasikan melalui GitHub Pages. Unduh gratis lalu sesuaikan teks, gambar, dan karya dengan identitasmu.",
+    "preview": "https://kristantosaputra2-jpg.github.io/portfolio-ekspresi/",
+    "repo": "https://github.com/kristantosaputra2-jpg/portfolio-ekspresi",
+    "added": "2026-12-03",
+    "title_en": "Porto Ekspresi — Creative 3D Portfolio",
+    "description_en": "A dark creative portfolio template featuring an expressive 3D character, interactive animations, a moving visual gallery, and sections for your profile, services, and projects. Built with React, TypeScript, Tailwind CSS, and Framer Motion. Responsive and ready to publish with GitHub Pages. Download for free and customize the text, images, and projects to make it your own."
+  }
+]
