@@ -19,5 +19,27 @@
     "added": "2026-12-03",
     "title_en": "easylog-atoll",
     "description_en": "A full-screen deep-sea hero template: a sunken log where coral grows wherever the cursor moves. It opens with a pixelated preloader that counts to 100%, then the headline blurs in letter by letter. Built with Vite + React + TypeScript, responsive on phone and desktop, every line of copy editable in one file (content.ts), and ready for GitHub Pages."
+  },
+  {
+    "title": "fernhollow",
+    "thumbnail": "/assets/uploads/fernhollow-thumbnail.jpg",
+    "description": "Template hero layar penuh di atas lembah malam 3D yang dipenuhi ribuan bunga bercahaya. Bunga mekar saat kamera mendekat, menjauh dari kursor, dan berhamburan jadi partikel saat tombol panah di-hover, lengkap dengan suara ambient yang bisa dinyalakan. Dibangun dengan Vite + TypeScript + three.js, responsif di HP dan desktop, semua teks bisa diganti di index.html, dan siap tayang di GitHub Pages.",
+    "video": "/assets/uploads/fernhollow-loop.mp4",
+    "preview": "https://kristantosaputra2-jpg.github.io/fernhollow/",
+    "repo": "https://github.com/kristantosaputra2-jpg/fernhollow",
+    "added": "2026-12-03",
+    "title_en": "fernhollow",
+    "description_en": "A full-screen hero over a 3D night valley filled with thousands of glowing flowers. Flowers bloom as the camera approaches, move away from the cursor, and scatter into floating particles when the arrow button is hovered, with an ambient soundtrack you can switch on. Built with Vite + TypeScript + three.js, responsive on phone and desktop, all copy editable in index.html, and ready for GitHub Pages."
+  },
+  {
+    "title": "record-wall",
+    "thumbnail": "/assets/uploads/record-wall-thumbnail.jpg",
+    "description": "Template satu halaman berupa dinding ruang tamu interaktif dengan rak piringan hitam. Geser deretan sampul album di dinding, atau tarik piringan dari rak: sampulnya naik dan terbuka di dinding, piringan meluncur keluar, lengan pemutar muncul, dan tombol play memutar piringan dengan musik yang dibuat langsung di browser. Dibuat dalam satu file HTML dengan CSS dan JavaScript biasa tanpa library, responsif di HP dan desktop, semua album dan teks bisa diganti di index.html, dan siap tayang di GitHub Pages.",
+    "video": "/assets/uploads/record-wall-loop.mp4",
+    "preview": "https://kristantosaputra2-jpg.github.io/record-wall/",
+    "repo": "https://github.com/kristantosaputra2-jpg/record-wall",
+    "added": "2026-12-03",
+    "title_en": "record-wall",
+    "description_en": "A one-page template of an interactive living-room wall with a vinyl shelf. Slide through the album covers on the wall, or pull a record from the shelf: the sleeve rises and unfolds on the wall, the vinyl slides out, a tonearm appears, and play spins the record with music generated live in the browser. Built as a single HTML file with plain CSS and JavaScript and no libraries, responsive on phone and desktop, every album and line of copy editable in index.html, and ready for GitHub Pages."
   }
 ]
