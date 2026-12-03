@@ -8,5 +8,16 @@
     "added": "2026-12-03",
     "title_en": "Porto Ekspresi — Creative 3D Portfolio",
     "description_en": "A dark creative portfolio template featuring an expressive 3D character, interactive animations, a moving visual gallery, and sections for your profile, services, and projects. Built with React, TypeScript, Tailwind CSS, and Framer Motion. Responsive and ready to publish with GitHub Pages. Download for free and customize the text, images, and projects to make it your own."
+  },
+  {
+    "title": "easylog-atoll",
+    "thumbnail": "/assets/uploads/easylog-atoll-thumbnail.jpg",
+    "description": "Template hero layar penuh bertema laut dalam: kayu tenggelam yang ditumbuhi terumbu karang di mana pun kursor bergerak. Dibuka dengan preloader berpiksel yang menghitung sampai 100%, lalu judul muncul per huruf dengan efek blur. Dibangun dengan Vite + React + TypeScript, responsif di HP dan desktop, semua teks bisa diganti di satu file (content.ts), dan siap tayang di GitHub Pages.",
+    "video": "/assets/uploads/easylog-atoll-loop_1.mp4",
+    "preview": "https://kristantosaputra2-jpg.github.io/easylog-atoll/",
+    "repo": "https://github.com/kristantosaputra2-jpg/easylog-atoll",
+    "added": "2026-12-03",
+    "title_en": "easylog-atoll",
+    "description_en": "A full-screen deep-sea hero template: a sunken log where coral grows wherever the cursor moves. It opens with a pixelated preloader that counts to 100%, then the headline blurs in letter by letter. Built with Vite + React + TypeScript, responsive on phone and desktop, every line of copy editable in one file (content.ts), and ready for GitHub Pages."
   }
 ]
