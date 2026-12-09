@@ -20,7 +20,7 @@ const getJSON=async path=>{const r=await fetch(path,{cache:'no-cache'});if(!r.ok
  window.SITE=site;
  try { const t=await getJSON('karya/template.json'); window.TEMPLATES=Array.isArray(t)?t:(t.templates||[]); } catch { window.TEMPLATES=[]; }
  if(site.meta){ document.title=site.meta.title||document.title; const d=document.querySelector('meta[name="description"]'); if(d&&site.meta.description) d.setAttribute('content',site.meta.description); }
- const s=document.createElement('script');s.src='js/main.js?v=v3-4';s.onload=()=>{
+ const s=document.createElement('script');s.src='js/main.js?v=v3-5';s.onload=()=>{
   mountSupport(window.SITE.support,document.getElementById('footer'));
  };s.onerror=()=>{document.body.classList.remove('loading');document.getElementById('app').textContent='File tampilan tidak dapat dimuat.';};document.body.append(s);
 })();
