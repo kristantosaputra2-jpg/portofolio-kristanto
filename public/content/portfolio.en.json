@@ -248,7 +248,9 @@
             "src": "assets/projects/step-by-steph/view-5.png",
             "alt": "Step by Steph Tour — website view 5"
           }
-        ]
+        ],
+        "download": "",
+        "downloadLabel": ""
       },
       {
         "title": "Web SMPN 7 Katingan Hilir",
@@ -279,7 +281,9 @@
             "src": "assets/projects/12-smpn7-hero.png",
             "alt": "SMP Negeri 7 Katingan Hilir home page"
           }
-        ]
+        ],
+        "download": "",
+        "downloadLabel": ""
       },
       {
         "title": "Rumah Sehat Care",
@@ -313,7 +317,9 @@
             "src": "assets/projects/rumah-sehat-care/view-4.png",
             "alt": "Rumah Sehat Care — medicines and medical equipment"
           }
-        ]
+        ],
+        "download": "",
+        "downloadLabel": ""
       },
       {
         "title": "SIAP Kelurahan",
@@ -347,7 +353,9 @@
             "src": "assets/projects/13-siap-kelurahan-logo.png",
             "alt": "SIAP Kelurahan — logo from the project source."
           }
-        ]
+        ],
+        "download": "",
+        "downloadLabel": ""
       },
       {
         "title": "Q-Sat Edu",
@@ -377,7 +385,9 @@
             "src": "assets/projects/09-qsat-logo.png",
             "alt": "Q-Sat Edu — logo from the project source."
           }
-        ]
+        ],
+        "download": "",
+        "downloadLabel": ""
       },
       {
         "title": "Kelasku",
@@ -404,7 +414,9 @@
             "src": "assets/projects/01-kelasku-dashboard-mobile-terbaru.jpeg",
             "alt": "Kelasku — latest dashboard from a user; replaces the old Kelasku preview."
           }
-        ]
+        ],
+        "download": "",
+        "downloadLabel": ""
       },
       {
         "title": "LEWU CBT",
@@ -435,7 +447,9 @@
             "src": "assets/projects/04-lewu-maskot.png",
             "alt": "LEWU CBT — mascot from the project documentation."
           }
-        ]
+        ],
+        "download": "",
+        "downloadLabel": ""
       },
       {
         "image": "",
@@ -462,7 +476,9 @@
             "src": "assets/projects/03-thinklab-ikon.png",
             "alt": "ThinkLab — icon from the app build. Original resolution is 192 px; don't enlarge it for a hero."
           }
-        ]
+        ],
+        "download": "",
+        "downloadLabel": ""
       },
       {
         "title": "SMP Negeri 5 Sanaman Mantikei",
@@ -483,7 +499,9 @@
         "stack": "HTML / CSS / JavaScript",
         "ai": "",
         "note": "Screens taken from the local project source. Publication status not yet verified.",
-        "link": ""
+        "link": "",
+        "download": "",
+        "downloadLabel": ""
       },
       {
         "title": "Lab Maya Air dan Api",
@@ -497,7 +515,7 @@
         "deco": "pin",
         "statusType": "live",
         "status": "",
-        "platform": "Android (APK)",
+        "platform": "Android (APK) & Windows",
         "problem": "Integers feel abstract, yet floods and peat fires are part of students' daily lives in Kalimantan.",
         "solution": "Simulations of water levels, flood alarms, peat water, fires, and haze, so students learn numeracy from their own context.",
         "users": "Junior high students, teachers",
@@ -518,7 +536,9 @@
             "src": "assets/projects/02-lab-maya-pilihan-aktivitas.jpeg",
             "alt": "Lab Maya Air dan Api — Numbers, Algebra, and Equations & Inequalities menus, from a user."
           }
-        ]
+        ],
+        "download": "https://drive.google.com/drive/folders/1olM1rIL9udpbStMyRwJ5DMuRM4YIqihM?usp=sharing",
+        "downloadLabel": "Download Lab Maya (Windows & Android)"
       },
       {
         "image": "",
@@ -539,7 +559,9 @@
         "solution": "One platform for administration, student data, QR attendance, learning, assessment, daily journals, character building, literacy and numeracy, extracurriculars, school programs, and communication with parents.",
         "users": "Principals, teachers, homeroom teachers, students, parents, school staff",
         "stack": "Web · architecture in progress",
-        "note": "An integrated education management and operations information system. Designed for SMP Negeri 7 Katingan Hilir; a standalone app, separate from Kelasku."
+        "note": "An integrated education management and operations information system. Designed for SMP Negeri 7 Katingan Hilir; a standalone app, separate from Kelasku.",
+        "download": "",
+        "downloadLabel": ""
       },
       {
         "image": "",
@@ -559,7 +581,9 @@
         "solution": "Helps teachers generate exam questions with generative AI, cutting the time it takes to write them.",
         "users": "Teachers",
         "stack": "Python · Streamlit",
-        "note": "The interface is still being updated."
+        "note": "The interface is still being updated.",
+        "download": "",
+        "downloadLabel": ""
       },
       {
         "title": "BlockKode",
@@ -580,7 +604,9 @@
         "stack": "HTML · CSS · JavaScript",
         "ai": "",
         "note": "Already built. Testing and publishing are still being checked.",
-        "link": ""
+        "link": "",
+        "download": "",
+        "downloadLabel": ""
       },
       {
         "title": "MyStep",
@@ -600,7 +626,9 @@
         "stack": "Kotlin · Jetpack Compose · Android Studio · Gradle",
         "ai": "",
         "note": "The build runs on the Android emulator. Testing on a real phone comes next; not on the Play Store yet.",
-        "link": ""
+        "link": "",
+        "download": "",
+        "downloadLabel": ""
       },
       {
         "title": "PIJAR",
@@ -630,7 +658,9 @@
             "src": "assets/projects/10-pijar-lima-tahap-mobile.png",
             "alt": "PIJAR — screenshot of the five PIJAR stages in use."
           }
-        ]
+        ],
+        "download": "https://drive.google.com/drive/folders/1olM1rIL9udpbStMyRwJ5DMuRM4YIqihM?usp=sharing",
+        "downloadLabel": "Download PIJAR modules & Lab Maya"
       },
       {
         "title": "Cepat Tepat Pangkat",
@@ -651,7 +681,9 @@
         "stack": "HTML / CSS / JavaScript",
         "ai": "",
         "note": "Screens taken from the local project source. Publication status not yet verified.",
-        "link": ""
+        "link": "",
+        "download": "",
+        "downloadLabel": ""
       },
       {
         "title": "Math Strike Force",
@@ -672,13 +704,16 @@
         "stack": "HTML / CSS / JavaScript",
         "ai": "",
         "note": "Screens taken from the local project source. Publication status not yet verified.",
-        "link": ""
+        "link": "",
+        "download": "",
+        "downloadLabel": ""
       }
     ],
     "moreLabel": "Follow the process on Instagram",
     "moreLink": "https://instagram.com/kelasmrk",
     "initial": 9,
-    "moreAll": "Show all work"
+    "moreAll": "Show all work",
+    "dl": "Download"
   },
   "expertise": {
     "title": "Expertise",

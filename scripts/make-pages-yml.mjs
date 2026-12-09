@@ -16,14 +16,14 @@ const L = {
   href: 'Tautan', work: 'Karya / proyek', titleHl: 'Judul (bagian distabilo)', intro: 'Pengantar', filters: 'Filter', key: 'Kode filter (jangan diubah)',
   projects: 'Daftar proyek', sub: 'Subjudul', cats: 'Kategori (kode filter)', thumb: 'Ilustrasi bawaan (kode)', image: 'Gambar utama', deco: 'Hiasan (tape/pin)',
   statusType: 'Status', status: 'Teks status', platform: 'Platform', problem: 'Masalah', solution: 'Solusi', users: 'Untuk siapa', stack: 'Teknologi',
-  ai: 'AI di produk', link: 'Tautan / teks tombol', images: 'Galeri gambar', src: 'Gambar', alt: 'Keterangan gambar', moreLabel: 'Teks tombol Instagram',
+  ai: 'AI di produk', link: 'Tautan / teks tombol', downloadLabel: 'Teks tombol unduh (contoh: Unduh Lab Maya)', dl: 'Teks tombol unduh kecil di kartu', images: 'Galeri gambar', src: 'Gambar', alt: 'Keterangan gambar', moreLabel: 'Teks tombol Instagram',
   moreLink: 'Tautan Instagram', initial: 'Jumlah kartu yang tampil awal', moreAll: 'Teks tombol tampilkan semua', expertise: 'Keahlian', cards: 'Kartu',
   icon: 'Ikon (kode)', desc: 'Deskripsi', go: 'Tujuan tombol (kode)', groups: 'Kelompok', process: 'Cara kerja', steps: 'Langkah', workedGroups: 'Daftar klien & komunitas',
   contact: 'Kontak', lead: 'Pengantar', email: 'Email', socials: 'Media sosial', instagram: 'Instagram', tiktok: 'TikTok', youtube: 'YouTube',
   whatsapp: 'WhatsApp (nomor, contoh 0812...)', facebook: 'Facebook', linkedin: 'LinkedIn', website: 'Website', formTitle: 'Judul formulir', purposes: 'Pilihan keperluan',
   footer: 'Footer', copy: 'Teks hak cipta', base: 'Slogan bawah', support: 'Traktir Kopi', enabled: 'Tampilkan', mode: 'Mode (biarkan "link")',
   message: 'Pesan', buttonLabel: 'Teks tombol', url: 'Tautan (https://)', templates: 'Teks bagian Template', all: 'Teks "Semua"', free: 'Teks "Gratis"',
-  premium: 'Teks "Premium"', isNew: 'Teks "Baru"', preview: 'Teks "Preview"', download: 'Teks "Download ZIP"', buy: 'Teks "Beli"', previewOnly: 'Teks "Hanya pratinjau"',
+  premium: 'Teks "Premium"', isNew: 'Teks "Baru"', preview: 'Teks "Preview"', download: 'Link unduhan (Google Drive) / teks "Download ZIP"', buy: 'Teks "Beli"', previewOnly: 'Teks "Hanya pratinjau"',
   open: 'Teks "Buka di tab baru"', close: 'Teks "Tutup"', laptop: 'Teks "Laptop"', phone: 'Teks "HP"', loading: 'Teks memuat', blocked: 'Teks bila pratinjau ditolak'
 };
 const IMAGE_KEYS = new Set(['image', 'src']);

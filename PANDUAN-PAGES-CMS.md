@@ -94,3 +94,17 @@ node scripts/make-pages-yml.mjs
 ```
 
 lalu commit `.pages.yml` yang baru.
+
+## Tombol "Unduh" di kartu proyek (Google Drive)
+
+Kartu proyek bisa punya tombol merah **Unduh**. Kalau diklik, folder atau file Google Drive terbuka di tab baru.
+
+Cara mengisinya di Pages CMS: buka **Portofolio**, lalu **Karya / proyek**, lalu **Daftar proyek**, dan pilih proyeknya.
+- **Link unduhan (Google Drive)**: tempel link folder atau file Drive.
+- **Teks tombol unduh**: teks tombol di jendela detail, misalnya `Unduh Lab Maya (Windows & Android)`.
+- Kosongkan keduanya kalau proyek itu tidak punya unduhan, maka tombolnya hilang.
+- Untuk versi Inggris, isi juga di file EN dengan teks Inggris.
+
+Teks tombol kecil di kartu diatur di **Karya / proyek → Teks tombol unduh kecil di kartu** (`Unduh` / `Download`).
+
+Penting: izin berbagi folder di Drive harus **"Siapa saja yang memiliki link"**. Kalau tidak, pengunjung akan diminta login atau meminta akses.

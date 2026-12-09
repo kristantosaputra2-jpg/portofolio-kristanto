@@ -418,3 +418,9 @@ footer .base{border-top:1px solid #262626;padding:14px 0;text-align:center;font-
   .strings .ann{opacity:1}
   .hl{background-size:100% 40%}
 }
+/* tombol unduh (Drive) di kartu & modal proyek */
+.card-dl{display:inline-flex;align-items:center;gap:6px;margin-top:8px;padding:5px 12px;border-radius:999px;background:var(--red);color:#fff;font-size:13px;font-weight:600;text-decoration:none;box-shadow:2px 2px 0 rgba(0,0,0,.18);transition:transform .2s}
+.card-dl:hover,.card-dl:focus-visible{transform:translateY(-2px) rotate(-1deg)}
+.card-dl svg{flex:none}
+.modal .golink.dl{background:var(--red);color:#fff;border-color:var(--red)}
+.modal .golink.dl svg{width:16px;height:16px;margin-right:6px;vertical-align:-3px}
