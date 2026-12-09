@@ -145,6 +145,13 @@
     return '<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">' + t + '</svg>';
   }
 
+  function dlChips(p, w){
+    var list = (p.downloads || []).filter(function(d){ return d && d.url; });
+    var h = list.map(function(d){ return '<a class="card-dl" href="' + url(d.url) + '" target="_blank" rel="noopener" data-cursor="link">' + DL + ' ' + esc(d.short || d.label || w.dl || 'Unduh') + '</a>'; }).join('');
+    if (p.download) h += '<a class="card-dl" href="' + url(p.download) + '" target="_blank" rel="noopener" data-cursor="link">' + DL + ' ' + esc(w.dl || 'Unduh') + '</a>';
+    return h ? '<span class="card-dls">' + h + '</span>' : '';
+  }
+
   function tWork(){
     var w = S.work;
     var lim = +w.initial || 0;
@@ -152,7 +159,7 @@
       return '<div role="button" tabindex="0" class="card zoom' + (lim && i >= lim ? ' extra' : '') + '" style="--sd:' + ((i % 3) * .12) + 's" data-c="' + esc((p.cats || []).join(' ')) + '" data-i="' + i + '" data-cursor="view" aria-label="Lihat detail ' + esc(p.title) + '">' +
         (p.deco === 'pin' ? '<span class="pin"></span>' : '<span class="tape"></span>') +
         '<div class="thumb">' + thumbHtml(p) + badge(p) + '<span class="peek">Lihat detail →</span></div>' +
-        '<div class="card-foot"><span><b>' + esc(p.title) + '</b><i>' + esc(p.sub) + '</i>' + (p.platform ? '<em class="plat">' + esc(p.platform) + '</em>' : '') + (p.download ? '<a class="card-dl" href="' + url(p.download) + '" target="_blank" rel="noopener" data-cursor="link">' + DL + ' ' + esc(w.dl || 'Unduh') + '</a>' : '') + '</span><span class="arrow-c">' + ARROW + '</span></div></div>';
+        '<div class="card-foot"><span><b>' + esc(p.title) + '</b><i>' + esc(p.sub) + '</i>' + (p.platform ? '<em class="plat">' + esc(p.platform) + '</em>' : '') + dlChips(p, w) + '</span><span class="arrow-c">' + ARROW + '</span></div></div>';
     }).join('');
     return '<section id="work" style="padding-top:40px"><div class="wrap">' +
       '<div class="sec-top reveal"><div><span class="label-line">' + esc(w.label) + '</span>' +
@@ -322,7 +329,7 @@
         if (!r[1]) return;
         var dt = D.createElement('dt'), dd = D.createElement('dd'); dt.textContent = r[0]; dd.textContent = r[1]; dl.appendChild(dt); dl.appendChild(dd);
       });
-      $('#m-link').innerHTML = (p.download ? '<a class="btn golink dl" href="' + url(p.download) + '" target="_blank" rel="noopener">' + DL + ' ' + esc(p.downloadLabel || S.work.dl || 'Unduh') + '</a>' : '') + (p.link ? '<a class="btn golink" href="' + url(p.link) + '" target="_blank" rel="noopener">Buka proyek ' + ARROW + '</a>' : '');
+      $('#m-link').innerHTML = (p.downloads || []).filter(function(d){ return d && d.url; }).map(function(d){ return '<a class="btn golink dl" href="' + url(d.url) + '" target="_blank" rel="noopener">' + DL + ' ' + esc(d.label || d.short || S.work.dl || 'Unduh') + '</a>'; }).join('') + (p.download ? '<a class="btn golink dl" href="' + url(p.download) + '" target="_blank" rel="noopener">' + DL + ' ' + esc(p.downloadLabel || S.work.dl || 'Unduh') + '</a>' : '') + (p.link ? '<a class="btn golink" href="' + url(p.link) + '" target="_blank" rel="noopener">Buka proyek ' + ARROW + '</a>' : '');
       modal.classList.add('open'); $('.x', modal).focus();
       if (W.__lenis) W.__lenis.stop();
     }

@@ -16,7 +16,7 @@ const L = {
   href: 'Tautan', work: 'Karya / proyek', titleHl: 'Judul (bagian distabilo)', intro: 'Pengantar', filters: 'Filter', key: 'Kode filter (jangan diubah)',
   projects: 'Daftar proyek', sub: 'Subjudul', cats: 'Kategori (kode filter)', thumb: 'Ilustrasi bawaan (kode)', image: 'Gambar utama', deco: 'Hiasan (tape/pin)',
   statusType: 'Status', status: 'Teks status', platform: 'Platform', problem: 'Masalah', solution: 'Solusi', users: 'Untuk siapa', stack: 'Teknologi',
-  ai: 'AI di produk', link: 'Tautan / teks tombol', downloadLabel: 'Teks tombol unduh (contoh: Unduh Lab Maya)', dl: 'Teks tombol unduh kecil di kartu', images: 'Galeri gambar', src: 'Gambar', alt: 'Keterangan gambar', moreLabel: 'Teks tombol Instagram',
+  ai: 'AI di produk', link: 'Tautan / teks tombol', downloadLabel: 'Teks tombol unduh (contoh: Unduh Lab Maya)', dl: 'Teks tombol unduh kecil di kartu', downloads: 'Tombol unduh per file (Windows, Android, dll.)', short: 'Teks pendek di kartu (contoh: Windows)', images: 'Galeri gambar', src: 'Gambar', alt: 'Keterangan gambar', moreLabel: 'Teks tombol Instagram',
   moreLink: 'Tautan Instagram', initial: 'Jumlah kartu yang tampil awal', moreAll: 'Teks tombol tampilkan semua', expertise: 'Keahlian', cards: 'Kartu',
   icon: 'Ikon (kode)', desc: 'Deskripsi', go: 'Tujuan tombol (kode)', groups: 'Kelompok', process: 'Cara kerja', steps: 'Langkah', workedGroups: 'Daftar klien & komunitas',
   contact: 'Kontak', lead: 'Pengantar', email: 'Email', socials: 'Media sosial', instagram: 'Instagram', tiktok: 'TikTok', youtube: 'YouTube',

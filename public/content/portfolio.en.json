@@ -537,8 +537,20 @@
             "alt": "Lab Maya Air dan Api — Numbers, Algebra, and Equations & Inequalities menus, from a user."
           }
         ],
-        "download": "https://drive.google.com/drive/folders/1olM1rIL9udpbStMyRwJ5DMuRM4YIqihM?usp=sharing",
-        "downloadLabel": "Download Lab Maya (Windows & Android)"
+        "download": "",
+        "downloadLabel": "",
+        "downloads": [
+          {
+            "short": "Windows",
+            "label": "Download for Windows (±387 MB)",
+            "url": "https://drive.google.com/uc?export=download&id=1RVGLuv2DbIqSEi-2_vlKLXMu051Ciz_i"
+          },
+          {
+            "short": "Android",
+            "label": "Download for Android (APK, ±9 MB)",
+            "url": "https://drive.google.com/uc?export=download&id=1vy-ZNcc19fiSizmRaRfoNhWb7rYdVIS9"
+          }
+        ]
       },
       {
         "image": "",

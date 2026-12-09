@@ -537,8 +537,20 @@
             "alt": "Lab Maya Air dan Api — Menu Bilangan, Aljabar, serta Persamaan dan Pertidaksamaan dari pengguna."
           }
         ],
-        "download": "https://drive.google.com/drive/folders/1olM1rIL9udpbStMyRwJ5DMuRM4YIqihM?usp=sharing",
-        "downloadLabel": "Unduh Lab Maya (Windows & Android)"
+        "download": "",
+        "downloadLabel": "",
+        "downloads": [
+          {
+            "short": "Windows",
+            "label": "Unduh untuk Windows (±387 MB)",
+            "url": "https://drive.google.com/uc?export=download&id=1RVGLuv2DbIqSEi-2_vlKLXMu051Ciz_i"
+          },
+          {
+            "short": "Android",
+            "label": "Unduh untuk Android (APK, ±9 MB)",
+            "url": "https://drive.google.com/uc?export=download&id=1vy-ZNcc19fiSizmRaRfoNhWb7rYdVIS9"
+          }
+        ]
       },
       {
         "image": "",

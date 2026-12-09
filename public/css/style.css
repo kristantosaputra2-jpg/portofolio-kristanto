@@ -424,3 +424,5 @@ footer .base{border-top:1px solid #262626;padding:14px 0;text-align:center;font-
 .card-dl svg{flex:none}
 .modal .golink.dl{background:var(--red);color:#fff;border-color:var(--red)}
 .modal .golink.dl svg{width:16px;height:16px;margin-right:6px;vertical-align:-3px}
+.card-dls{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.card-dls .card-dl{margin-top:0}
